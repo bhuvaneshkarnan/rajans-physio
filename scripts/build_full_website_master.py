@@ -480,11 +480,11 @@ def render_homepage():
 
           <div>
             <div class="photo-card" style="border-radius:18px; overflow:hidden; border:1px solid #EEF2F4; background:#FFFFFF;">
-              <img src="assets/images/clinic_entrance.jpg" alt="Home Visit Care Program" class="doorstep-img"/>
+              <img src="assets/images/clinic_front_view.jpg" alt="Rajan's Physiotherapy Centre Chromepet Facade &amp; Home Visit Team" class="doorstep-img"/>
               <div style="padding:16px 20px; background:#FFFFFF;">
                 <div style="font-size:14px; font-weight:700; color:#233E85; margin-bottom:4px;">Direct Residence Coverage</div>
                 <p style="font-size:12.5px; color:#536B88; margin:0; line-height:1.5;">
-                  Serving Chromepet, Pallavaram, Tambaram &amp; nearby South Chennai neighborhoods.
+                  Coordinated daily from our renovated Chromepet center across Pallavaram, Tambaram &amp; South Chennai.
                 </p>
               </div>
             </div>
@@ -506,22 +506,38 @@ def render_homepage():
           </p>
         </div>
 
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:20px;">
+        <div class="facility-grid">
           <div class="photo-card reveal-blur stagger-1">
-            <img src="assets/images/clinic_interior_reception.jpg" alt="Reception & Consultation Desk" style="width:100%; height:220px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Reception &amp; Consultation Desk</div>
+            <img src="assets/images/clinic_front_view.jpg" alt="Clinic Exterior &amp; Entrance Facade" style="width:100%; height:220px; object-fit:cover; object-position:100% 35%; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Clinic Exterior &amp; Entrance</div>
           </div>
           <div class="photo-card reveal-blur stagger-2">
-            <img src="assets/images/clinic_treatment_beds.jpg" alt="Scanning Laser Suite" style="width:100%; height:220px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Scanning Laser &amp; Therapy Suites</div>
+            <img src="assets/images/clinic_waiting_area.jpg" alt="Warm Wooden Waiting Lounge" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Waiting Lounge &amp; Spine Panel</div>
           </div>
           <div class="photo-card reveal-blur stagger-3">
-            <img src="assets/images/clinic_therapy_equipment.jpg" alt="Electroson 608 Electrotherapy" style="width:100%; height:220px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Electroson 608 &amp; Shockwave Console</div>
+            <img src="assets/images/clinic_front_office.jpg" alt="Front Office Reception Desk" style="width:100%; height:220px; object-fit:cover; object-position:center 28%; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Front Office Reception Desk</div>
           </div>
           <div class="photo-card reveal-blur stagger-4">
-            <img src="assets/images/clinic_consultation_area.jpg" alt="Dorn Spinal Wall Graphics" style="width:100%; height:220px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Dorn Method Spine Alignment Station</div>
+            <img src="assets/images/clinic_manipulation_room.jpg" alt="Dorn &amp; Spinal Manipulation Room" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Spinal Manipulation Suite</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-1">
+            <img src="assets/images/clinic_laser_machines.jpg" alt="Tech Laser SS-2000 &amp; Multi-Modality Suite" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Scanning Laser, TECAR &amp; ESWT</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-2">
+            <img src="assets/images/clinic_electro_room.jpg" alt="Electrotherapy &amp; Ultrasound Suite" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Electrotherapy &amp; Ultrasound Suite</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-3">
+            <img src="assets/images/clinic_rehab_studio.jpg" alt="Sports Rehabilitation &amp; Exercise Studio" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Sports Rehab &amp; Exercise Studio</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-4">
+            <img src="assets/images/clinic_speech_room_1.jpg" alt="FireFly Speech &amp; Language Therapy Suite" style="width:100%; height:220px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; font-weight:600; color:#233E85;">Speech &amp; Language Therapy Suite</div>
           </div>
         </div>
 
@@ -653,7 +669,7 @@ def build_core_pages():
 
           <div>
             <div class="photo-card" style="">
-              <img src="{asset_prefix}images/dr_prabhu_rajan_profile.jpg" alt="Dr. Prabhu Rajan, PT" style="width:100%; height:440px; object-fit:cover; display:block;" loading="eager"/>
+              <img src="{asset_prefix}images/dr_prabhu_rajan_profile.jpg" alt="Dr. Prabhu Rajan, PT" style="width:100%; height:440px; object-fit:cover; object-position:center 15%; display:block;" loading="eager"/>
               <div style="padding:18px 22px; background:#FFFFFF; border-top:1px solid #EEF2F4;">
                 <h4 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.24 !important; color:#233E85 !important; margin:0 0 4px 0;">
                   Dr. Prabhu Rajan, PT (Dr. Prabhu R, PT)

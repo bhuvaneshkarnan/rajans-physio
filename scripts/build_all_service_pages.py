@@ -20,8 +20,10 @@ SERVICES_DATA = [
         "icon": SVG_SPINE,
         "h1": "Gentle, non-manipulative spinal alignment for lasting pain relief.",
         "lead": "Unlike aggressive chiropractic cracking or temporary painkiller masking, the Dorn Method is an internationally respected, active-dynamic manual therapy that restores spinal vertebrae and joints to their natural anatomical alignment while the patient moves naturally.",
-        "img": "clinic_consultation_area.jpg",
-        "img_caption": "Dr. Prabhu Rajan's consultation room featuring Dorn spinal vertebrae & pelvic alignment charts.",
+        "img": "clinic_manipulation_room.jpg",
+        "img_pos": "center center",
+        "img_height": "360px",
+        "img_caption": "Dedicated spinal manipulation suite with anatomical vertebrae model & ergonomic Dorn alignment table.",
         "why_title": "Why the Dorn Method Excels over Conventional Manipulation",
         "why_text": "In conventional manipulation, the joint is thrust while the surrounding musculature is passive, triggering a reflexive defensive spasm. In the Dorn Method, Dr. Prabhu Rajan guides the patient into controlled rhythmic movements (such as swinging a leg or arm). This distracts the muscular neuromuscular guard, allowing the vertebrae to slip effortlessly back into place without trauma or ligament strain.",
         "steps": [
@@ -53,8 +55,10 @@ SERVICES_DATA = [
         "icon": SVG_LASER,
         "h1": "Deep photobiomodulation to accelerate tissue repair and kill pain.",
         "lead": "Our advanced scanning laser system delivers targeted coherent light energy deep into musculoskeletal tissues. It stimulates mitochondrial ATP production, quenches acute and chronic inflammation, and speeds cellular healing up to 40% faster than rest alone.",
-        "img": "clinic_treatment_beds.jpg",
-        "img_caption": "Scanning laser and electrotherapy suites at Rajan's Physiotherapy Centre, Chromepet.",
+        "img": "clinic_laser_machines.jpg",
+        "img_pos": "center center",
+        "img_height": "360px",
+        "img_caption": "Tech Laser SS-2000 scanning laser system alongside multi-modality units at Rajan's Physiotherapy Centre, Chromepet.",
         "why_title": "The Biological Science of Scanning Laser Photobiomodulation",
         "why_text": "When monochromatic photons penetrate deep tissue layers, they are absorbed by Cytochrome C Oxidase in the cellular mitochondria. This triggers a surge in Adenosine Triphosphate (ATP) synthesis, releases nitric oxide to dilate local micro-capillaries, and suppresses pain-signaling bradykinin. The result is rapid cellular regeneration and immediate reduction in neurogenic pain.",
         "steps": [
@@ -86,8 +90,10 @@ SERVICES_DATA = [
         "icon": SVG_WAVE,
         "h1": "Acoustic shockwaves to dissolve calcification and restart chronic healing.",
         "lead": "When chronic injuries have stalled in a sluggish, painful plateau for months or years, Radial Extracorporeal Shockwave Therapy (ESWT) delivers high-energy acoustic pulses that break down calcium deposits, stimulate angiogenesis (new blood vessels), and trigger a fresh biological healing cycle.",
-        "img": "clinic_therapy_equipment.jpg",
-        "img_caption": "Multi-modality shockwave and electrotherapy units at our Chromepet clinic.",
+        "img": "clinic_shockwave_unit.jpg",
+        "img_pos": "center 26%",
+        "img_height": "420px",
+        "img_caption": "HMS Medical Systems PST-5000s Radial Shockwave (ESWT) unit at our Chromepet clinic.",
         "why_title": "How Shockwave Converts Chronic Degeneration into Active Healing",
         "why_text": "Chronic tendinopathies and heel spurs suffer from poor local vascularity and disorganized scar matrix. Radial shockwaves produce high mechanical tension and cavitation bubbles that physically break micro-calcifications and stimulate Substance P wash-out. This mobilizes mesenchymal stem cells and activates growth factors (VEGF, eNOS), restarting healthy tissue remodeling.",
         "steps": [
@@ -119,8 +125,10 @@ SERVICES_DATA = [
         "icon": SVG_NEEDLE,
         "h1": "Precision intramuscular trigger point release for deep muscle knots.",
         "lead": "Clinical Dry Needling uses ultra-fine, sterile filiform needles placed directly into hyper-irritable taut bands of muscle tissue (myofascial trigger points). This mechanical reset elicits a therapeutic 'local twitch response' that immediately halts chronic muscle spasm, restores blood flow, and eliminates referred pain.",
-        "img": "clinic_treatment_room_1.jpg",
-        "img_caption": "Clean, sanitized clinical examination and treatment room at Chromepet.",
+        "img": "clinic_manipulation_bed.jpg",
+        "img_pos": "center center",
+        "img_height": "360px",
+        "img_caption": "Private multi-section manual therapy and certified dry needling (CDNT) suite at Chromepet.",
         "why_title": "Dry Needling vs. Acupuncture: Understanding the Difference",
         "why_text": "While acupuncture is rooted in traditional Chinese meridian flow, Dry Needling is a strictly Western, evidence-based neuro-musculoskeletal medical intervention. Dr. Prabhu Rajan (certified CDNT USA) identifies contracted sarcomere knots through orthopedic palpation and targets the motor endplate directly, releasing trapped lactic acid and normalizing local biochemical pH.",
         "steps": [
@@ -152,8 +160,10 @@ SERVICES_DATA = [
         "icon": SVG_ZAP,
         "h1": "Deep endogenous thermal energy for knee arthritis and athletic trauma.",
         "lead": "TECAR (Capacitive and Resistive Energy Transfer) utilizes high-frequency electromagnetic waves to activate natural cellular regeneration from within deep tissues. Unlike hot packs that only warm the skin surface, TECAR generates internal therapeutic heat inside dense ligaments, joint capsules, and deep muscle bellies.",
-        "img": "clinic_treatment_beds.jpg",
-        "img_caption": "Advanced diathermy and laser rehabilitation consoles at Rajan's Physiotherapy.",
+        "img": "clinic_tecar_unit.jpg",
+        "img_pos": "center 28%",
+        "img_height": "420px",
+        "img_caption": "Dedicated 448 kHz Capacitive-Resistive TECAR radiofrequency diathermy console at Rajan's Physiotherapy.",
         "why_title": "Capacitive vs. Resistive: Two Frequencies for Full-Depth Healing",
         "why_text": "TECAR utilizes two specialized handpieces: the Capacitive electrode concentrates energy in superficial, fluid-rich tissues (muscles, lymphatic vessels) to rapidly flush hematomas and edema; while the Resistive electrode concentrates energy into high-resistance fibrous tissues (tendons, ligaments, joint capsules, and periosteum) to stimulate collagen remodeling and deep joint mobility.",
         "steps": [
@@ -185,8 +195,10 @@ SERVICES_DATA = [
         "icon": SVG_LAYERS,
         "h1": "Decompress tight fascia and dissolve stubborn scar tissue.",
         "lead": "While most therapies compress tissues inward, Kinesio Cupping uses therapeutic negative suction pressure to lift skin and superficial fascia away from the muscle, creating room for micro-circulation and lymphatic drainage. Combined with IASTM (Instrument-Assisted Soft Tissue Mobilization) stainless steel contour blades, it breaks down restrictive adhesions.",
-        "img": "clinic_consultation_area.jpg",
-        "img_caption": "Manual therapy and postural correction station at our Chromepet practice.",
+        "img": "clinic_rehab_archway.jpg",
+        "img_pos": "center 35%",
+        "img_height": "360px",
+        "img_caption": "Rehabilitation archway & manual myofascial release wing at our Chromepet practice.",
         "why_title": "Why Fascial Restriction Causes Persistent, Mysterious Aches",
         "why_text": "Fascia is an interconnected 3D spiderweb of connective tissue enveloping every muscle, nerve, and bone. After an injury or years of poor posture, fascia dehydrates and forms microscopic cross-links and adhesions that restrict joint glide and squeeze pain receptors. By combining negative suction cupping with bevel-edged IASTM instruments, Dr. Prabhu Rajan rehydrates the fascial plane and restores effortless movement.",
         "steps": [
@@ -218,8 +230,10 @@ SERVICES_DATA = [
         "icon": SVG_ACTIVITY,
         "h1": "Targeted electrotherapy and ultrasound to soothe acute nerve and joint pain.",
         "lead": "Equipped with state-of-the-art multi-channel clinical consoles (including our Electroson 608 unit), our electrotherapy suite delivers precision electrical and acoustic waves that block pain signals at the spinal gate, promote ultrasonic acoustic micromassage, and re-educate weakened muscles.",
-        "img": "clinic_therapy_equipment.jpg",
-        "img_caption": "Authentic clinical photograph of the Electroson 608 ultrasound and electrotherapy suite at Chromepet.",
+        "img": "clinic_electro_room.jpg",
+        "img_pos": "center center",
+        "img_height": "360px",
+        "img_caption": "Spacious multi-bed electrotherapy, IFT, and therapeutic ultrasound suite at Chromepet.",
         "why_title": "The Dual Action of IFT and Therapeutic Ultrasound",
         "why_text": "Interferential Therapy (IFT) crosses two medium-frequency electrical currents inside deep tissues to produce a low-frequency therapeutic beat. This activates the spinal Gate Control mechanism, flooding the nervous system with endorphins and reducing deep muscular spasms without painful skin irritation. Therapeutic ultrasound (1 MHz & 3 MHz) simultaneously vibrates cellular membranes at 1 million cycles per second, increasing cell permeability and accelerating healing.",
         "steps": [
@@ -251,8 +265,10 @@ SERVICES_DATA = [
         "icon": SVG_AWARD,
         "h1": "Elite sports injury rehabilitation and return-to-play conditioning.",
         "lead": "Led by Dr. Prabhu Rajan, PT—holding a Master of Physiotherapy in Sports (MPT Sports 2013) with 17 years of experience treating athletes, cricket players, badminton enthusiasts, and fitness pros—we offer structured, phase-based rehabilitation that restores explosive power, joint stability, and prevents re-injury.",
-        "img": "dr_prabhu_rajan_profile.jpg",
-        "img_caption": "Dr. Prabhu Rajan, PT (MPT Sports, Dr.Acu, CDNT USA, Vice Chairman AIDTA).",
+        "img": "clinic_rehab_studio.jpg",
+        "img_pos": "center center",
+        "img_height": "360px",
+        "img_caption": "Dedicated sports injury rehabilitation studio with functional balance, strength & agility equipment.",
         "why_title": "The 4-Phase Sports Rehabilitation Framework",
         "why_text": "Athletes cannot afford partial recoveries. A prematurely rehabilitated ligament is twice as likely to re-tear. Our sports medicine protocol takes you through four distinct phases: Acute Protection & Inflammation Control, Restoring Full Biomechanical Range, Progressive Eccentric Strength & Proprioception, and Sport-Specific Plyometric Conditioning before issuing a formal Return-to-Play clearance.",
         "steps": [
@@ -284,8 +300,10 @@ SERVICES_DATA = [
         "icon": SVG_HOME,
         "h1": "Doctor-led physiotherapy delivered directly to your home bedside.",
         "lead": "When severe pain, post-surgical weakness, stroke hemiplegia, or elderly frailty makes traveling to a clinic painful or unsafe, Rajan's Physiotherapy brings hospital-grade clinical rehabilitation directly to your residence with our dedicated in-home care team.",
-        "img": "clinic_entrance.jpg",
-        "img_caption": "Rajan's Physiotherapy Centre headquarters in Chromepet, coordinating home care visits daily.",
+        "img": "clinic_front_view.jpg",
+        "img_pos": "96% 35%",
+        "img_height": "360px",
+        "img_caption": "Rajan's Physiotherapy Centre Chromepet headquarters coordinating daily home care visits.",
         "why_title": "Why In-Home Physiotherapy is Essential for Certain Conditions",
         "why_text": "Navigating stairs, getting into cars, and sitting in traffic immediately following major joint replacements or spinal surgeries can aggravate swelling and risk joint dislocation. Our therapists arrive with portable ultrasound, TENS/IFT, needling, and exercise bands, allowing patients to recover in the comfort, hygiene, and dignity of their own home under direct family supervision.",
         "steps": [
@@ -422,7 +440,7 @@ def render_service_page(service, depth_prefix):
 
           <div>
             <div class="photo-card" style="">
-              <img src="{asset_prefix}images/{service['img']}" alt="{service['title']}" style="width:100%; height:340px; object-fit:cover; display:block;" loading="eager"/>
+              <img src="{asset_prefix}images/{service['img']}" alt="{service['title']}" style="width:100%; height:{service.get('img_height', '360px')}; object-fit:cover; object-position:{service.get('img_pos', 'center center')}; display:block;" loading="eager"/>
               <div style="padding:18px 22px; background:#FFFFFF; border-top:1px solid #EEF2F4;">
                 <p style="font-size:13px; line-height:1.55; color:#536B88; margin:0;">
                   <strong>Chromepet Practice:</strong> {service['img_caption']}
@@ -630,16 +648,28 @@ def render_contact_page(depth_prefix):
         <!-- CLINIC PHOTO BANNER -->
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-bottom:48px;">
           <div class="photo-card reveal-blur stagger-1">
-            <img src="{asset_prefix}images/clinic_entrance.jpg" alt="Clinic Entrance Chromepet" style="width:100%; height:240px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; color:#536B88; font-weight:600;">Main Entrance &bull; No. 9/29C Chromepet</div>
+            <img src="{asset_prefix}images/clinic_front_view.jpg" alt="Clinic Exterior Chromepet" style="width:100%; height:240px; object-fit:cover; object-position:100% 35%; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Main Entrance &bull; No. 9/29C Chromepet</div>
           </div>
           <div class="photo-card reveal-blur stagger-2">
-            <img src="{asset_prefix}images/clinic_interior_reception.jpg" alt="Reception Area" style="width:100%; height:240px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; color:#536B88; font-weight:600;">Patient Waiting &bull; Consultation Desk</div>
+            <img src="{asset_prefix}images/clinic_waiting_area.jpg" alt="Wooden Waiting Lounge" style="width:100%; height:240px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Patient Waiting &bull; Foyer Lounge</div>
           </div>
           <div class="photo-card reveal-blur stagger-3">
-            <img src="{asset_prefix}images/clinic_treatment_beds.jpg" alt="Treatment Suites" style="width:100%; height:240px; object-fit:cover; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; color:#536B88; font-weight:600;">Therapy Suites &bull; Laser &amp; Electrotherapy</div>
+            <img src="{asset_prefix}images/clinic_front_office.jpg" alt="Front Office Check-In Desk" style="width:100%; height:240px; object-fit:cover; object-position:center 28%; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Front Office Consultation Desk</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-1">
+            <img src="{asset_prefix}images/clinic_manipulation_room.jpg" alt="Spinal Manipulation Suite" style="width:100%; height:240px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Spinal Manipulation &amp; Dorn Suite</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-2">
+            <img src="{asset_prefix}images/clinic_laser_machines.jpg" alt="Scanning Laser &amp; Modality Consoles" style="width:100%; height:240px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Therapy Suites &bull; Laser, TECAR &amp; ESWT</div>
+          </div>
+          <div class="photo-card reveal-blur stagger-3">
+            <img src="{asset_prefix}images/clinic_rehab_studio.jpg" alt="Sports Rehabilitation Studio" style="width:100%; height:240px; object-fit:cover; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Sports &amp; Functional Rehab Studio</div>
           </div>
         </div>
 

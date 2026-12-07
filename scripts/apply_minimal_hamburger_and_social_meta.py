@@ -111,18 +111,17 @@ minimal_hamburger_css = """
   }
 """
 
-# Replace previous Hamburger Button block in clinic-custom.css
+# Replace previous Hamburger Button block in clinic-custom.css only if not already updated
 old_hamburger_pattern = r'/\*\s*Hamburger Button\s*\*/.*?(?=/\*\s*Mobile Slide-down Navigation Drawer)'
-if re.search(old_hamburger_pattern, css, re.DOTALL):
+if "CLEAN & MINIMALIST HAMBURGER BUTTON" in css:
+    print("Minimal hamburger styles already present in clinic-custom.css; skipping CSS rewrite.")
+elif re.search(old_hamburger_pattern, css, re.DOTALL):
     css = re.sub(old_hamburger_pattern, minimal_hamburger_css + "\n  ", css, flags=re.DOTALL)
+    with open(CSS_PATH, "w", encoding="utf-8") as f:
+        f.write(css)
     print("Replaced old hamburger styles in clinic-custom.css")
 else:
-    # Append inside media query
-    css += "\n" + minimal_hamburger_css
-    print("Appended minimal hamburger styles to clinic-custom.css")
-
-with open(CSS_PATH, "w", encoding="utf-8") as f:
-    f.write(css)
+    print("Warning: could not locate Hamburger Button block safely; skipping.")
 
 # Also ensure dreamlab.webflow.css overrides any background on .w-nav-button.w--open
 WEBFLOW_CSS_PATH = os.path.join("assets", "css", "dreamlab.webflow.css")
@@ -281,7 +280,9 @@ for rel_path in html_files:
         cleaned_head = re.sub(r'<meta[^>]+name=[\'"]description[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<meta[^>]+property=[\'"]og:[^>]+>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<meta[^>]+name=[\'"]twitter:[^>]+>', '', cleaned_head, flags=re.IGNORECASE)
+        cleaned_head = re.sub(r'<meta[^>]+name=[\'"]theme-color[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<link[^>]+rel=[\'"]canonical[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
+        cleaned_head = re.sub(r'<link[^>]+rel=[\'"](?:shortcut icon|apple-touch-icon|icon)[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', cleaned_head, flags=re.DOTALL)
         
         new_meta = generate_social_meta(rel_path)

@@ -5,7 +5,8 @@ scripts = [
     'scripts/build_full_website_master.py',
     'scripts/build_all_service_pages.py',
     'scripts/update_legal_pages.py',
-    'scripts/update_blog_pages.py'
+    'scripts/update_blog_pages.py',
+    'scripts/apply_minimal_hamburger_and_social_meta.py'
 ]
 
 for s in scripts:

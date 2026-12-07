@@ -15,3 +15,8 @@ mob_*.png
 Thumbs.db
 ehthumbs.db
 .DS_Store
+
+# Raw camera files (converted web JPEGs live in assets/images/)
+*.ARW
+*.arw
+

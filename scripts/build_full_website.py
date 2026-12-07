@@ -106,10 +106,10 @@ def get_global_nav(depth_prefix, active_item):
 
         <!-- HAMBURGER BUTTON -->
         <div class="menu-button w-nav-button" aria-label="Toggle navigation" role="button" tabindex="0">
-          <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block; flex-shrink:0;">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+          <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block; flex-shrink:0;">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
           </svg>
         </div>
       </div>

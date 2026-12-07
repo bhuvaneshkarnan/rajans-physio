@@ -32,6 +32,22 @@ def update_blog_file(filepath, depth_prefix):
     # Replace old teal
     content_inner = content_inner.replace('#19535F', '#233E85').replace('#19535f', '#233E85')
     content_inner = content_inner.replace('#133E47', '#172A5C').replace('#E8F1F2', '#EEF3FA')
+
+    # Replace old Webflow stock JPEG images with newly updated clinic images
+    stock_map = {
+        '6450eeefc2e29772cd12bcbb_image11.jpeg': 'clinic_manipulation_room.jpg',
+        '6450eeefc2e2977e9d12bcb7_image4.jpeg': 'clinic_waiting_area.jpg',
+        '6475b366ed49970529d05c66_image5.jpeg': 'clinic_laser_machines.jpg',
+        '6475b366ed49970529d05c67_image9.jpeg': 'clinic_electro_room.jpg',
+        '6475b366ed49970529d05c68_image19.jpeg': 'clinic_manipulation_bed.jpg',
+        '6475b366ed49970529d05c69_image7.jpeg': 'clinic_rehab_studio.jpg',
+        '6475b366ed49970529d05c6a_image16.jpeg': 'clinic_rehab_archway.jpg',
+        '6475b366ed49970529d05c6b_image11.jpeg': 'clinic_front_view.jpg',
+    }
+    content_inner = re.sub(r'\s+sizes="[^"]*"', '', content_inner)
+    content_inner = re.sub(r'\s+srcset="[^"]*"', '', content_inner)
+    for old_f, new_f in stock_map.items():
+        content_inner = content_inner.replace(old_f, new_f)
     
     asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
     if depth_prefix:
@@ -57,5 +73,9 @@ if os.path.exists(os.path.join(ROOT_DIR, 'blog', 'index.html')):
 for post in glob.glob(os.path.join(ROOT_DIR, 'blog', '*.html')):
     if not post.endswith('index.html'):
         update_blog_file(post, "../")
+
+# Update clean URL blog subpost folders (blog/*/index.html)
+for subpost in glob.glob(os.path.join(ROOT_DIR, 'blog', '*', 'index.html')):
+    update_blog_file(subpost, "../../")
 
 print("Blog pages updated!")

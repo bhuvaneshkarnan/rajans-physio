@@ -48,7 +48,7 @@ draw.text((420, 245), "Evidence-informed rehabilitation in Chromepet, Chennai", 
 draw.text((420, 280), "Over 15,000+ patients healed without surgery", fill='#4A5568', font=font_sub)
 
 # Modality badges
-modalities = ["Dorn Spinal Therapy", "Laser Therapy", "Shockwave ESWT", "Sports Rehab", "Home Visits"]
+modalities = ["Dorn Spinal Therapy", "Laser Therapy", "Shockwave ESWT", "Sports Rehab"]
 mx = 420
 my = 330
 for m in modalities:
@@ -56,26 +56,24 @@ for m in modalities:
     tw = bbox[2] - bbox[0]
     draw.rounded_rectangle([mx, my, mx + tw + 24, my + 34], radius=17, fill='#EEF3FA', outline='#DCE5F5', width=1)
     draw.text((mx + 12, my + 8), m, fill='#233E85', font=font_badge)
-    mx += tw + 14
-    if mx > 1120:
-        break
+    mx += tw + 34
 
 # Doctor card under logo on left
 doc_box = [70, 385, 370, 565]
 draw.rounded_rectangle(doc_box, radius=18, fill='#FFFFFF', outline='#DCE5F5', width=1)
-draw.text((90, 402), "Lead Consultant:", fill='#718096', font=font_sm)
+draw.text((90, 402), "Lead Consultant:", fill='#718096', font=ImageFont.truetype(font_reg_path, 15))
 draw.text((90, 426), "Dr. Prabhu Rajan, PT", fill='#233E85', font=font_sm_bold)
-draw.text((90, 456), "17+ Yrs Exp  •  MPT Sports", fill='#ED1D7F', font=font_badge)
-draw.text((90, 482), "MIAP L-27944  •  Vice Chairman AIDTA", fill='#4A5568', font=font_sm)
-draw.text((90, 520), "📞 +91 90426 12895", fill='#233E85', font=font_sm_bold)
+draw.text((90, 456), "17+ Yrs Exp  |  MPT Sports", fill='#ED1D7F', font=ImageFont.truetype(font_bold_path, 14))
+draw.text((90, 484), "MIAP L-27944 | Vice Chair AIDTA", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 14))
+draw.text((90, 522), "Phone: +91 90426 12895", fill='#233E85', font=font_sm_bold)
 
 # Trust & Address box on right
 trust_box = [420, 385, 1130, 565]
 draw.rounded_rectangle(trust_box, radius=18, fill='#FFFFFF', outline='#DCE5F5', width=1)
-draw.text((450, 405), "Practo 99% Recommended (513+ Ratings)  •  Justdial 4.9 Stars (730+ Reviews)", fill='#233E85', font=font_sm_bold)
-draw.text((450, 445), "Location: No. 9 / 29C, 1st Cross St, Nagappa Nagar, Chromepet, Chennai - 600044", fill='#4A5568', font=font_sm)
-draw.text((450, 480), "Landmark: Behind Chromepet Police Station / Near Shastri Colony", fill='#718096', font=font_sm)
-draw.text((450, 520), "🌐 rajans-physio.vercel.app  •  Mon-Sat: 9:30 AM - 8:30 PM", fill='#233E85', font=font_sm_bold)
+draw.text((445, 406), "Practo 99% Recommended (513+ Ratings)  |  Justdial 4.9 Stars (730+ Reviews)", fill='#233E85', font=ImageFont.truetype(font_bold_path, 16))
+draw.text((445, 446), "Address: No. 9 / 29C, 1st Cross St, Nagappa Nagar, Chromepet, Chennai - 600044", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 16))
+draw.text((445, 480), "Landmark: Behind Chromepet Police Station / Near Shastri Colony", fill='#718096', font=ImageFont.truetype(font_reg_path, 15))
+draw.text((445, 522), "rajans-physio.vercel.app   |   Mon-Sat: 9:30 AM - 8:30 PM", fill='#233E85', font=font_sm_bold)
 
 out_jpg = os.path.join('assets', 'images', 'og-share-card.jpg')
 out_png = os.path.join('assets', 'images', 'og-share-card.png')
