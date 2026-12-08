@@ -13,10 +13,10 @@ ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SERVICES_DATA = [
     {
         "slug": "dorn-spinal-therapy",
-        "title": "Dorn Method Spinal Alignment & Gentle Joint Therapy | Chromepet Chennai",
-        "desc": "Non-invasive, gentle Dorn spinal alignment led by Dr. Prabhu Rajan, Vice Chairman of All India Dorn Therapy Association (AIDTA). Effective relief for slip disc, sciatica, scoliosis, and neck pain in Chromepet.",
-        "kicker": "SPINAL CARE &bull; AIDTA VICE CHAIRMAN LED",
-        "badge": "Vice Chairman, All India Dorn Therapy Association (AIDTA)",
+        "title": "Dorn Method Spinal Alignment & Gentle Joint Therapy | Chrompet Chennai",
+        "desc": "Non-invasive, gentle Dorn spinal alignment led by Dr. Prabhu Rajan, PT (Founder, Head Sports Physio & Integrated Manual Therapist). Effective relief for slip disc, sciatica, scoliosis, and neck pain in Chrompet.",
+        "kicker": "SPINAL CARE &bull; INTEGRATED MANUAL THERAPY",
+        "badge": "Integrated Manual Therapist &bull; Dorn Spinal Alignment",
         "icon": SVG_SPINE,
         "h1": "Gentle, non-manipulative spinal alignment for lasting pain relief.",
         "lead": "Unlike aggressive chiropractic cracking or temporary painkiller masking, the Dorn Method is an internationally respected, active-dynamic manual therapy that restores spinal vertebrae and joints to their natural anatomical alignment while the patient moves naturally.",
@@ -290,41 +290,6 @@ SERVICES_DATA = [
             ("Do you treat recreational weekend athletes or only professionals?", "We treat athletes of all levels! Whether you play competitive cricket, run marathons, play weekend badminton, or work out at the gym, our sports rehabilitation protocols are tailored to your specific athletic goals."),
             ("How do you determine when it is safe to return to competitive sports?", "We do not guess. We conduct objective functional testing, including limb symmetry index (LSI), single-leg hop tests, Y-balance tests, and sport-specific agility drills before granting full clearance.")
         ]
-    },
-    {
-        "slug": "home-physiotherapy",
-        "title": "Dedicated In-Home Physiotherapy Program | Chromepet, Pallavaram, Tambaram",
-        "desc": "Expert in-home physiotherapy visits across Chromepet, Pallavaram, and Tambaram by Rajan's Physiotherapy Centre. Post-surgery, stroke recovery, and geriatric care directly at your bedside.",
-        "kicker": "DOORSTEP HEALTHCARE &bull; CHROMPEPET, PALLAVARAM & TAMBARAM",
-        "badge": "Doctor-Supervised In-Home Visits &bull; Portable Equipment",
-        "icon": SVG_HOME,
-        "h1": "Doctor-led physiotherapy delivered directly to your home bedside.",
-        "lead": "When severe pain, post-surgical weakness, stroke hemiplegia, or elderly frailty makes traveling to a clinic painful or unsafe, Rajan's Physiotherapy brings hospital-grade clinical rehabilitation directly to your residence with our dedicated in-home care team.",
-        "img": "clinic_front_view.jpg",
-        "img_pos": "96% 35%",
-        "img_height": "360px",
-        "img_caption": "Rajan's Physiotherapy Centre Chromepet headquarters coordinating daily home care visits.",
-        "why_title": "Why In-Home Physiotherapy is Essential for Certain Conditions",
-        "why_text": "Navigating stairs, getting into cars, and sitting in traffic immediately following major joint replacements or spinal surgeries can aggravate swelling and risk joint dislocation. Our therapists arrive with portable ultrasound, TENS/IFT, needling, and exercise bands, allowing patients to recover in the comfort, hygiene, and dignity of their own home under direct family supervision.",
-        "steps": [
-            ("Home Visit Booking & Pre-Assessment", "Contact our Chromepet clinic via phone or WhatsApp. We review your discharge summary, MRI, or doctor's prescription."),
-            ("Initial Bedside Examination", "Our experienced physiotherapist conducts a thorough in-home evaluation of joint mobility, pain levels, and home safety."),
-            ("Hands-On Bedside Therapy", "Administering modalities, passive range-of-motion, gait retraining, and transfer training right in your bedroom or living room."),
-            ("Family & Caregiver Education", "Teaching family members safe lifting techniques, bed positioning to prevent bedsores, and home exercise assistance.")
-        ],
-        "conditions": [
-            ("Post-Total Knee & Hip Replacement (TKR/THR)", "Immediate post-operative mobilization, walking aid weaning, and continuous passive motion in your bedroom.", SVG_HOME),
-            ("Stroke, Paralysis & Hemiplegia Recovery", "Neuro-developmental therapy (NDT) to retrain arm and leg motor control, balance, and independent standing.", SVG_CROSSHAIR),
-            ("Geriatric Mobility & Fall Prevention", "Gently rebuilds muscle strength and balance confidence for elderly parents who have become bed-bound or fearful of falling.", SVG_ACTIVITY),
-            ("Severe Acute Slip Disc & Sciatica", "When acute back spasms make walking or sitting in a car impossible, we deliver pain-relieving therapy to your bed.", SVG_SHIELD),
-            ("Parkinson's Disease Mobility Training", "Rhythmic auditory cueing, trunk rotation, and gait-lengthening drills to overcome freezing of gait.", SVG_ZAP),
-            ("Post-Fracture Bedside Rehabilitation", "Safe, doctor-guided weight-bearing progression and range-of-motion restoration following plaster removal or surgical plating.", SVG_CHECK)
-        ],
-        "faqs": [
-            ("Which Chennai localities do your home visit teams cover?", "We cover Chromepet, Pallavaram, Tambaram (East & West), Chitlapakkam, Hasthinapuram, Radha Nagar, Nemilichery, and adjoining South Chennai neighborhoods."),
-            ("What equipment does the visiting physiotherapist bring?", "Our therapists bring portable therapeutic ultrasound, digital TENS/IFT units, resistance bands, dry needling supplies, and pulse oximeters directly to your home."),
-            ("What is the cost of an in-home physiotherapy session?", "Home visit sessions range between ₹800 and ₹1,200 per visit depending on distance from our Chromepet clinic and complexity of care. Discounted weekly and monthly packages are available.")
-        ]
     }
 ]
 
@@ -501,11 +466,11 @@ def render_service_page(service, depth_prefix):
             <p style="font-size:14.5px; line-height:1.6 !important; color:#334E54 !important; margin-bottom:18px;">
               With 17 years of specialized practice, Dr. Prabhu Rajan personally conducts every initial biomechanical evaluation, formulates your therapy plan, and monitors your progress every session.
             </p>
-            <div style="display:flex; flex-wrap:wrap; gap:16px; font-size:13.5px; font-weight:600; color:#233E85;">
+            <div style="display:flex; flex-wrap:wrap; gap:14px; font-size:13.5px; font-weight:600; color:#233E85;">
               <span>&bull; MIAP L-27944</span>
-              <span>&bull; MPT Sports (2013)</span>
-              <span>&bull; CDNT (USA)</span>
-              <span>&bull; Vice Chairman AIDTA</span>
+              <span>&bull; MPT (Sports)</span>
+              <span>&bull; MD (AM) &amp; Dr.Acu</span>
+              <span>&bull; CDNT, CSMT, CEOMT</span>
             </div>
           </div>
           <div style="text-align:right;">
@@ -555,8 +520,8 @@ def render_contact_page(depth_prefix):
     if not home_link.endswith(('/', 'index.html')):
         home_link = home_link + "index.html" if home_link else "./index.html"
 
-    title = "Contact & Clinic Location | Rajan's Physiotherapy Chromepet Chennai"
-    desc = "Visit Rajan's Physiotherapy & Pain Relief Centre in Chromepet, Chennai. Behind Chromepet Police Station. Call +91 90426 12895 or book via WhatsApp."
+    title = "Contact & Clinic Location | Rajan's Physiotherapy Chrompet Chennai"
+    desc = "Visit Rajan's Physiotherapy & Pain Relief Centre at No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044. Call +91 90426 12895 or +91 98405 12895."
 
     return f"""{get_global_head(title, desc, asset_prefix)}
 {get_global_nav(depth_prefix, "contact")}
@@ -574,13 +539,13 @@ def render_contact_page(depth_prefix):
 
         <div style="max-width:760px; margin-bottom:36px;">
           <div class="clinic-badge">
-            {SVG_MAP_PIN} Chromepet, Chennai &bull; Est. 2009
+            {SVG_MAP_PIN} Chrompet, Chennai &bull; Est. 2009
           </div>
           <h1 style="font-family:'Recoleta',Georgia,serif; font-size:clamp(32px, 4vw, 44px); line-height:1.18 !important; color:#233E85 !important; margin-bottom:16px;">
             Visit our clinic or speak directly with our team.
           </h1>
           <p style="font-size:16px; line-height:1.65 !important; color:#4A5568 !important; margin:0;">
-            Conveniently situated in Chromepet, Chennai (behind Chromepet Police Station), Rajan's Physiotherapy &amp; Pain Relief Centre provides clinical excellence and a welcoming, supportive healing environment.
+            Conveniently situated at No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044, Rajan's Physiotherapy &amp; Pain Relief Centre provides clinical excellence and a welcoming healing environment.
           </p>
         </div>
 
@@ -595,10 +560,9 @@ def render_contact_page(depth_prefix):
               Clinic Address
             </h3>
             <p style="font-size:14.5px; line-height:1.6 !important; color:#4A5568 !important; margin-bottom:14px;">
-              <strong>No. 9 / 29C, 1st Cross Street</strong>,<br>
-              Nagappa Nagar / New Colony,<br>
-              Chromepet, Chennai &ndash; 600044<br>
-              <span style="font-size:13px; color:#718096;">(Landmark: Behind Chromepet Police Station / Shastri Colony)</span>
+              <strong>No: 9, 1st Cross Street</strong>,<br>
+              Nagappa Nagar,<br>
+              Chrompet, Chennai 600044
             </p>
             <a href="https://share.google/tpyR96H2jyHYaLHxz" target="_blank" class="btn-secondary" style="font-size:13px; padding:8px 18px;">
               Open in Google Maps &rarr;
@@ -615,7 +579,7 @@ def render_contact_page(depth_prefix):
             </h3>
             <p style="font-size:14.5px; line-height:1.6 !important; color:#4A5568 !important; margin-bottom:14px;">
               <strong>Primary Phone:</strong> <a href="tel:9042612895" style="color:#233E85; font-weight:600; text-decoration:none;">+91 90426 12895</a><br>
-              <strong>Alternate Phone:</strong> <a href="tel:9840512895" style="color:#233E85; text-decoration:none;">+91 98405 12895</a><br>
+              <strong>Alternate Phone:</strong> <a href="tel:9840512895" style="color:#233E85; font-weight:600; text-decoration:none;">+91 98405 12895</a><br>
               <strong>WhatsApp:</strong> <a href="https://wa.me/919042612895" target="_blank" style="color:#25D366; font-weight:600; text-decoration:none;">+91 90426 12895</a>
             </p>
             <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" class="btn-whatsapp" style="font-size:13px; padding:8px 18px;">
@@ -631,16 +595,15 @@ def render_contact_page(depth_prefix):
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:20px; line-height:1.26 !important; color:#233E85 !important; margin-bottom:10px;">
               Working Hours
             </h3>
-            <p style="font-size:14px; line-height:1.6 !important; color:#4A5568 !important; margin-bottom:8px;">
+            <p style="font-size:14px; line-height:1.65 !important; color:#4A5568 !important; margin-bottom:8px;">
               <strong>Monday &ndash; Friday:</strong><br>
-              Morning: 9:30 AM &ndash; 2:00 PM<br>
-              Evening: 4:00 PM &ndash; 8:30 PM
+              9:30 AM &ndash; 8:00 PM
             </p>
             <p style="font-size:14px; line-height:1.6 !important; color:#4A5568 !important; margin-bottom:8px;">
               <strong>Saturday:</strong> 9:00 AM &ndash; 5:00 PM
             </p>
             <p style="font-size:13.5px; line-height:1.6 !important; color:#C53030 !important; margin:0;">
-              <strong>Sunday:</strong> Holiday (Emergency on Call)
+              <strong>Sunday:</strong> Holiday
             </p>
           </div>
         </div>
@@ -648,8 +611,8 @@ def render_contact_page(depth_prefix):
         <!-- CLINIC PHOTO BANNER -->
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:20px; margin-bottom:48px;">
           <div class="photo-card reveal-blur stagger-1">
-            <img src="{asset_prefix}images/clinic_front_view.jpg" alt="Clinic Exterior Chromepet" style="width:100%; height:240px; object-fit:cover; object-position:100% 35%; display:block;"/>
-            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Main Entrance &bull; No. 9/29C Chromepet</div>
+            <img src="{asset_prefix}images/clinic_front_view.jpg" alt="Clinic Exterior Chrompet" style="width:100%; height:240px; object-fit:cover; object-position:100% 35%; display:block;"/>
+            <div style="padding:14px 18px; font-size:13px; color:#233E85; font-weight:600;">Main Entrance &bull; No: 9, Nagappa Nagar, Chrompet</div>
           </div>
           <div class="photo-card reveal-blur stagger-2">
             <img src="{asset_prefix}images/clinic_waiting_area.jpg" alt="Wooden Waiting Lounge" style="width:100%; height:240px; object-fit:cover; display:block;"/>
@@ -691,7 +654,7 @@ def render_contact_page(depth_prefix):
               </div>
               <div>
                 <label style="display:block; font-size:13px; font-weight:600; color:#233E85; margin-bottom:6px;">Phone Number *</label>
-                <input type="tel" id="c_phone" required placeholder="e.g. 98400 12345" style="width:100%; padding:12px 16px; border:1px solid #CBD5E0; border-radius:10px; font-size:14px; outline:none;"/>
+                <input type="tel" id="c_phone" required placeholder="e.g. 98405 12895" style="width:100%; padding:12px 16px; border:1px solid #CBD5E0; border-radius:10px; font-size:14px; outline:none;"/>
               </div>
               <div>
                 <label style="display:block; font-size:13px; font-weight:600; color:#233E85; margin-bottom:6px;">Pain Area / Symptoms *</label>
@@ -708,11 +671,11 @@ def render_contact_page(depth_prefix):
             <div>
               <div class="section-kicker">EASY ACCESS</div>
               <h3 style="font-family:'Recoleta',Georgia,serif; font-size:24px; line-height:1.26 !important; color:#233E85 !important; margin-bottom:12px;">
-                How to reach our Chromepet clinic
+                How to reach our Chrompet clinic
               </h3>
               <ul style="padding-left:18px; margin:0 0 20px 0; font-size:14px; line-height:1.7; color:#4A5568;">
-                <li><strong>From GST Road / Chromepet Railway Station:</strong> Take Station Road toward New Colony, turn onto 1st Cross Street behind the police station (approx 5 mins).</li>
-                <li><strong>From Pallavaram:</strong> Head south along GST Road, cross MIT bridge, take New Colony main entrance.</li>
+                <li><strong>From GST Road / Chromepet Railway Station:</strong> Turn toward Nagappa Nagar onto 1st Cross Street (approx 5 mins from station).</li>
+                <li><strong>From Pallavaram:</strong> Head south along GST Road, cross MIT bridge, take the turn into Nagappa Nagar, 1st Cross Street.</li>
                 <li><strong>Parking:</strong> Dedicated two-wheeler parking and street car parking directly outside the clinic premises.</li>
               </ul>
             </div>
@@ -742,7 +705,7 @@ def render_contact_page(depth_prefix):
 
 # Generation execution
 def build_all():
-    print("Building all 9 service pages + contact page...")
+    print("Building all 8 service pages + contact page...")
     pages_to_build = []
 
     for s in SERVICES_DATA:

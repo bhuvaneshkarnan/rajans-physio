@@ -49,7 +49,6 @@ def get_global_nav(depth_prefix, active_item):
     home_act = "w--current" if active_item == "home" else ""
     about_act = "w--current" if active_item == "about" else ""
     services_act = "w--current" if active_item == "services" else ""
-    pricing_act = "w--current" if active_item == "pricing" else ""
     faq_act = "w--current" if active_item == "faq" else ""
     checker_act = "w--current" if active_item == "checker" else ""
     contact_act = "w--current" if active_item == "contact" else ""
@@ -91,11 +90,9 @@ def get_global_nav(depth_prefix, active_item):
               <a href="{depth_prefix}cupping-iastm.html" class="w-dropdown-link">{SVG_LAYERS} Cupping &amp; IASTM</a>
               <a href="{depth_prefix}electrotherapy.html" class="w-dropdown-link">{SVG_ACTIVITY} Electrotherapy &amp; Ultrasound</a>
               <a href="{depth_prefix}sports-rehabilitation.html" class="w-dropdown-link">{SVG_AWARD} Sports Injury Rehab</a>
-              <a href="{depth_prefix}home-physiotherapy.html" class="w-dropdown-link">{SVG_HOME} Home Visits Program</a>
             </nav>
           </div>
 
-          <a href="{depth_prefix}pricing.html" class="nav__link w-nav-link {pricing_act}">Pricing</a>
           <a href="{depth_prefix}faq.html" class="nav__link w-nav-link {faq_act}">FAQ</a>
           <a href="{depth_prefix}free-assessment.html" class="nav__link w-nav-link {checker_act}">Pain Checker</a>
           <a href="{depth_prefix}contact.html" class="nav__link w-nav-link {contact_act}">Contact</a>
@@ -151,10 +148,10 @@ def get_global_footer(depth_prefix):
           <div style="font-size:12px; font-weight:700; color:#ED1D7F; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">Quick Navigation</div>
           <ul style="list-style:none; padding:0; margin:0; line-height:2.0; font-size:14px;">
             <li><a href="{home_link}" class="footer-link">Home</a></li>
-            <li><a href="{depth_prefix}about.html" class="footer-link">About Dr. Prabhu Rajan</a></li>
+            <li><a href="{depth_prefix}about.html" class="footer-link">About Doctors &amp; Team</a></li>
             <li><a href="{depth_prefix}dorn-spinal-therapy.html" class="footer-link">Dorn Spinal Alignment</a></li>
             <li><a href="{depth_prefix}laser-therapy.html" class="footer-link">Advanced Laser Therapy</a></li>
-            <li><a href="{depth_prefix}pricing.html" class="footer-link">Transparent Pricing</a></li>
+            <li><a href="{depth_prefix}sports-rehabilitation.html" class="footer-link">Sports Injury Rehab</a></li>
             <li><a href="{depth_prefix}faq.html" class="footer-link">Patient FAQs</a></li>
             <li><a href="{depth_prefix}free-assessment.html" class="footer-link">Free Pain Checker</a></li>
           </ul>
@@ -164,14 +161,14 @@ def get_global_footer(depth_prefix):
         <div>
           <div style="font-size:12px; font-weight:700; color:#ED1D7F; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">Visit &amp; Contact</div>
           <p style="font-size:14px; line-height:1.55; color:#4A5568; margin-bottom:10px;">
-            No. 9 / 29C, 1st Cross St, Nagappa Nagar, Chromepet, Chennai &ndash; 600044<br>
-            <span style="font-size:12px; color:#718096;">(Behind Chromepet Police Station)</span>
+            No: 9, 1st Cross Street, Nagappa Nagar,<br>Chrompet, Chennai 600044
           </p>
           <p style="font-size:14px; line-height:1.55; color:#4A5568; margin-bottom:10px;">
-            <strong>Phone:</strong> <a href="tel:9042612895" style="color:#233E85; font-weight:700; text-decoration:none;">+91 90426 12895</a>
+            <strong>Phone:</strong> <a href="tel:9042612895" style="color:#233E85; font-weight:700; text-decoration:none;">+91 90426 12895</a> / <a href="tel:9840512895" style="color:#233E85; font-weight:700; text-decoration:none;">98405 12895</a>
           </p>
           <p style="font-size:14px; line-height:1.55; color:#4A5568; margin-bottom:12px;">
-            <strong>Timings:</strong> Mon&ndash;Sat: 9:30 AM&ndash;8:30 PM
+            <strong>Timings:</strong> Mon&ndash;Fri: 9:30 AM &ndash; 8:00 PM<br>
+            <span style="font-size:12.5px; color:#536B88;">Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday</span>
           </p>
           <a href="{depth_prefix}contact.html" style="font-size:13px; font-weight:700; color:#233E85; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
             View Map &amp; Directions &rarr;
@@ -209,7 +206,7 @@ def get_cta_section(depth_prefix):
           Take the first step toward lasting, root-cause pain relief.
         </h2>
         <p style="font-size:15.5px; line-height:1.6 !important; color:#EEF3FA !important; margin-bottom:28px; max-width:640px; margin-left:auto; margin-right:auto;">
-          Don't wait for pain to disrupt your work, sleep, or daily mobility. Consult Dr. Prabhu Rajan, PT at our Chromepet clinic or schedule an in-home evaluation today.
+          Don't wait for pain to disrupt your work, sleep, or daily mobility. Consult Dr. Prabhu Rajan, PT and our clinical physiotherapy team at our Chrompet clinic today.
         </p>
         <div style="display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
           <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20book%20a%20consultation" target="_blank" class="btn-whatsapp" style="padding:13px 26px; font-size:14.5px;">

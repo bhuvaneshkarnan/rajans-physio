@@ -2,7 +2,12 @@ import glob
 from datetime import datetime
 
 base = "https://rajans-physio.vercel.app"
-htmls = [f for f in glob.glob("*.html") if not f.startswith("404")]
+excluded = {
+    "404.html", "gdoc_export.html", "blog.html",
+    "medical-terms.html", "membership-terms.html",
+    "non-discrimination.html", "privacy-policy.html", "privacy-practices.html"
+}
+htmls = [f for f in glob.glob("*.html") if f not in excluded]
 lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 
 today = datetime.now().strftime("%Y-%m-%d")

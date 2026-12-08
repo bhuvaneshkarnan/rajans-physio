@@ -14,6 +14,81 @@ ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 with open(os.path.join(ROOT_DIR, 'extracted_data', 'clinic_data.json'), 'r', encoding='utf-8') as f:
     clinic_data = json.load(f)
 
+
+DOCTORS_TEAM = [
+    {
+        "name": "Dr. Prabhu Rajan, PT",
+        "role": "Founder, Head Sports Physio &amp; Integrated Manual Therapist",
+        "creds": "BPT, MPT (Sports), MD (AM), Dr.Acu, Dip MCP, Dip Varma, CDNT, CSMT, CEOMT, CKT, CCP, MIAP L-27944",
+        "img": "dr_prabhu_rajan_profile.jpg",
+    },
+    {
+        "name": "Dr. Bhavani.G, PT",
+        "role": "Superintendent Physiotherapist &amp; Manual Therapist",
+        "creds": "BPT, MPT (Paed), MD (AM), CKT, Dip VARMA, CDNT, CCP, CSMT, CEOMT, MIAP L-50461",
+        "img": "dr_bhavani_g.jpg",
+    },
+    {
+        "name": "Dr. Kousalya.M, PT",
+        "role": "Senior Physiotherapist &amp; Manual Therapist",
+        "creds": "BPT, CDNT, CSMT, CEOMT",
+        "img": "dr_kousalya_m.jpg",
+    },
+    {
+        "name": "Dr. Rasica. R, PT",
+        "role": "Senior Clinical Physiotherapist",
+        "creds": "BPT, Dip.Acupuncture, CDNT, CSMT, CEOMT, CCP, MIAP L-74462",
+        "img": "dr_rasica_r.jpg",
+    },
+    {
+        "name": "Dr. Nethra, PT",
+        "role": "Clinical Physiotherapist",
+        "creds": "BPT",
+        "img": "dr_nethra.jpg",
+    },
+]
+
+
+def render_doctors_section(asset_prefix, bg_color="#FFFFFF"):
+    """Render balanced 5-specialist clinical team grid using Doctors/ portraits."""
+    cards_html = ""
+    for idx, doc in enumerate(DOCTORS_TEAM, start=1):
+        stagger = f"stagger-{(idx % 6) or 6}"
+        cards_html += f"""          <div class="doctor-card reveal-blur {stagger}">
+            <div class="doctor-card__img-wrap">
+              <img src="{asset_prefix}images/{doc['img']}" alt="{doc['name']}" class="doctor-card__img" loading="lazy"/>
+            </div>
+            <div class="doctor-card__body">
+              <h3 style="font-family:'Recoleta',Georgia,serif; font-size:21px; line-height:1.25 !important; color:#233E85 !important; margin:0 0 6px 0;">
+                {doc['name']}
+              </h3>
+              <div style="font-size:13px; font-weight:700; color:#ED1D7F; line-height:1.45; margin-bottom:10px;">
+                {doc['role']}
+              </div>
+              <p style="font-size:13px; line-height:1.6 !important; color:#4A5568 !important; margin:0;">
+                {doc['creds']}
+              </p>
+            </div>
+          </div>\n"""
+
+    return f"""    <!-- SECTION 4: MEET OUR DOCTORS & CLINICAL TEAM -->
+    <section id="doctors" class="section" style="background:{bg_color}; padding:72px 0;">
+      <div class="container w-container">
+        <div style="text-align:center; max-width:740px; margin:0 auto 48px auto;">
+          <div class="section-kicker">OUR CLINICAL SPECIALISTS</div>
+          <h2 class="heading-2" style="font-size:clamp(30px, 3.8vw, 44px); line-height:1.2 !important; margin:0 0 16px 0;">
+            Meet our <span class="highlight highlight--line" style="display:inline; line-height:inherit;">doctors &amp; team.</span>
+          </h2>
+          <p class="section-subtitle">
+            Led by Founder Dr. Prabhu Rajan, PT alongside senior physiotherapists and integrated manual therapists committed to root-cause recovery.
+          </p>
+        </div>
+
+        <div class="doctors-grid">
+{cards_html}        </div>
+      </div>
+    </section>"""
+
 # -------------------------------------------------------------
 # 1. HOMEPAGE GENERATOR (Tight line-spacing, clean typography, 0 emojis)
 # -------------------------------------------------------------
@@ -21,8 +96,8 @@ def render_homepage():
     asset_prefix = "assets/"
     
     html = f"""{get_global_head(
-        "Rajan's Physiotherapy & Pain Relief Centre | Chromepet, Chennai (Since 2009)",
-        "Rajan's Physiotherapy & Pain Relief Centre in Chromepet, Chennai. Established 2009. Led by Dr. Prabhu Rajan, PT (17 Yrs Exp, MPT Sports, MIAP, AIDTA). Dorn method spinal alignment, scanning laser, shockwave & dry needling.",
+        "Rajan's Physiotherapy & Pain Relief Centre | Chrompet, Chennai (Since 2009)",
+        "Rajan's Physiotherapy & Pain Relief Centre in Chrompet, Chennai. Established 2009. Led by Dr. Prabhu Rajan, PT (17 Yrs Exp, MPT Sports, MIAP L-27944). Over 1L+ patients healed cleanly with Dorn spinal alignment, laser, shockwave & dry needling.",
         asset_prefix
     )}
 {get_global_nav("", "home")}
@@ -40,7 +115,7 @@ def render_homepage():
               Pain-free living starts <span class="highlight highlight--line" style="display:inline; line-height:inherit;">here.</span>
             </h1>
             <p class="text-lead" style="margin-bottom:24px;">
-              Over 15,000 patients successfully treated without surgery. We diagnose the biomechanical root cause of your pain &mdash; restoring mobility, freedom, and strength.
+              Over 1L+ patients successfully treated without surgery. We diagnose the biomechanical root cause of your pain &mdash; restoring mobility, freedom, and strength.
             </p>
 
             <div class="hero-ratings-group" style="display:flex; flex-wrap:wrap; gap:16px; margin-bottom:28px;">
@@ -67,7 +142,7 @@ def render_homepage():
                 <div class="hero-stat-label" style="font-size:12px; color:#536B88; font-weight:600; text-transform:uppercase;">Years Experience</div>
               </div>
               <div>
-                <div data-counter="15000" data-suffix="+" style="font-family:'Recoleta',Georgia,serif; font-size:26px; font-weight:700; color:#233E85; line-height:1.1;">15,000+</div>
+                <div data-counter="100" data-anim-suffix="K+" data-final="1L+" style="font-family:'Recoleta',Georgia,serif; font-size:26px; font-weight:700; color:#233E85; line-height:1.1;">1L+</div>
                 <div class="hero-stat-label" style="font-size:12px; color:#536B88; font-weight:600; text-transform:uppercase;">Patients Healed</div>
               </div>
               <div>
@@ -86,7 +161,7 @@ def render_homepage():
               <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div>
                   <div style="font-family:'Recoleta',Georgia,serif; font-size:18px; font-weight:700; color:#233E85; line-height:1.2;">Dr. Prabhu Rajan, PT</div>
-                  <div style="font-size:12.5px; color:#536B88;">Chief Physiotherapist &bull; MIAP L-27944</div>
+                  <div style="font-size:12.5px; color:#536B88;">Founder &amp; Head Sports Physio &bull; MIAP L-27944</div>
                 </div>
                 <div style="display:flex; align-items:center; gap:4px; background:#FEFCBF; padding:4px 10px; border-radius:20px; font-size:12.5px; font-weight:700; color:#744210;">
                   {SVG_STAR} <span data-counter="4.9" data-suffix=" / 5.0">4.9 / 5.0</span>
@@ -186,7 +261,7 @@ def render_homepage():
                   Sports &amp; Post-Surgical
                 </h3>
                 <p style="font-size:14px; line-height:1.6 !important; color:#4A5568 !important; margin:0 0 16px 0;">
-                  ACL rehabilitation, meniscus recovery, ligament sprains, total knee/hip replacement rehab, and athletic conditioning.
+                  ACL rehabilitation, meniscus recovery, ligament sprains, post-surgical orthopedic rehab, and athletic conditioning.
                 </p>
               </div>
               <div style="display:flex; align-items:center; justify-content:space-between; padding-top:14px; border-top:1px solid #EEF2F4; font-size:13px; font-weight:600; color:#233E85;">
@@ -396,7 +471,7 @@ def render_homepage():
             Root-cause healing vs. <span class="highlight highlight--line" style="display:inline; line-height:inherit;">temporary masking.</span>
           </h2>
           <p class="section-subtitle">
-            Here is why over 15,000 patients have trusted Dr. Prabhu Rajan since 2009 instead of living on endless medication or undergoing unnecessary surgery.
+            Here is why over 1L+ patients have trusted Dr. Prabhu Rajan since 2009 instead of living on endless medication or undergoing unnecessary surgery.
           </p>
         </div>
 
@@ -452,46 +527,7 @@ def render_homepage():
       </div>
     </section>
 
-    <!-- SECTION 4: HOME PHYSIOTHERAPY VISITS PROGRAM -->
-    <section class="section" style="background:#FFFFFF; padding:72px 0;">
-      <div class="container w-container">
-        <div class="doorstep-card reveal-blur">
-          <div>
-            <div class="section-kicker">IN-HOME REHABILITATION</div>
-            <h2 class="heading-2" style="font-size:clamp(28px, 3.6vw, 42px); line-height:1.2 !important; color:#233E85 !important; margin:0 0 16px 0;">
-              Expert physiotherapy delivered directly to your doorstep.
-            </h2>
-            <p style="font-size:15.5px; line-height:1.65 !important; color:#4A5568 !important; margin-bottom:22px;">
-              For post-surgical patients, elderly family members, stroke survivors, or acute bedridden cases unable to travel to our clinic. Our visiting therapists bring portable ultrasound, electrotherapy, and exercises directly to your bedside.
-            </p>
-            <div class="doorstep-locations">
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Chromepet</span></div>
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Pallavaram</span></div>
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Tambaram</span></div>
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Chitlapakkam</span></div>
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Hasthinapuram</span></div>
-              <div class="doorstep-loc-item">{SVG_CHECK} <span>Radha Nagar</span></div>
-            </div>
-            <a href="home-physiotherapy.html" class="btn-primary" style="display:inline-flex; align-items:center; gap:8px;">
-              <span>Learn About Home Visits</span>
-              {SVG_ARROW_RIGHT}
-            </a>
-          </div>
-
-          <div>
-            <div class="photo-card" style="border-radius:18px; overflow:hidden; border:1px solid #EEF2F4; background:#FFFFFF;">
-              <img src="assets/images/clinic_front_view.jpg" alt="Rajan's Physiotherapy Centre Chromepet Facade &amp; Home Visit Team" class="doorstep-img"/>
-              <div style="padding:16px 20px; background:#FFFFFF;">
-                <div style="font-size:14px; font-weight:700; color:#233E85; margin-bottom:4px;">Direct Residence Coverage</div>
-                <p style="font-size:12.5px; color:#536B88; margin:0; line-height:1.5;">
-                  Coordinated daily from our renovated Chromepet center across Pallavaram, Tambaram &amp; South Chennai.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+{render_doctors_section(asset_prefix, "#FFFFFF")}
 
     <!-- SECTION 5: CLINIC PHOTO TOUR & ENVIRONMENT -->
     <section class="section" style="background:#FAF6EE; padding:72px 0;">
@@ -612,10 +648,10 @@ def render_homepage():
 
 
 # -------------------------------------------------------------
-# 2. CORE PAGES BUILDER (About, Pricing, FAQ, Free Assessment)
+# 2. CORE PAGES BUILDER (About, FAQ, Free Assessment)
 # -------------------------------------------------------------
 def build_core_pages():
-    print("Building updated core pages (About, Pricing, FAQ, Free Assessment)...")
+    print("Building updated core pages (About, FAQ, Free Assessment)...")
     
     # 1. ABOUT US
     def render_about(depth_prefix):
@@ -625,8 +661,8 @@ def build_core_pages():
             home_link = home_link + "index.html" if home_link else "./index.html"
             
         return f"""{get_global_head(
-            "About Dr. Prabhu Rajan, PT & Rajan's Physiotherapy Centre | Chromepet Chennai",
-            "Learn about Dr. Prabhu Rajan, PT (17 Yrs Exp, MPT Sports, MIAP, Dr.Acu Colombo, Vice Chairman AIDTA) and the history of Rajan's Physiotherapy Centre established in 2009.",
+            "About Our Doctors & Team | Rajan's Physiotherapy Centre Chrompet Chennai",
+            "Meet Dr. Prabhu Rajan, PT (Founder, Head Sports Physio & Integrated Manual Therapist) and our experienced physiotherapy team at Rajan's Physiotherapy Centre, Chrompet, Chennai.",
             asset_prefix
         )}
 {get_global_nav(depth_prefix, "about")}
@@ -639,22 +675,22 @@ def build_core_pages():
         <div style="font-size:12px; font-weight:600; letter-spacing:0.8px; text-transform:uppercase; margin-bottom:18px; color:#536B88; display:flex; align-items:center; gap:8px;">
           <a href="{home_link}" style="color:#536B88; text-decoration:none;">Home</a>
           <span>/</span>
-          <span style="color:#233E85; font-weight:700;">About Dr. Prabhu Rajan &amp; Clinic</span>
+          <span style="color:#233E85; font-weight:700;">About Our Doctors &amp; Clinic</span>
         </div>
 
         <div class="hero-grid">
           <div>
             <div class="clinic-badge">
-              {SVG_AWARD} Founder &amp; Chief Physiotherapist
+              {SVG_AWARD} Founder &amp; Head Sports Physio
             </div>
             <h1 class="heading-1" style="font-size:clamp(30px, 3.8vw, 44px); line-height:1.18 !important; margin-bottom:16px;">
               Healing through root-cause science, empathy &amp; dedication since 2009.
             </h1>
             <p class="text-lead" style="margin-bottom:20px;">
-              Founded by Dr. Prabhu Rajan, PT in Chromepet, Chennai, Rajan's Physiotherapy &amp; Pain Relief Centre was built on a foundational promise: treating the whole human being, not just a pain symptom on a prescription pad.
+              Founded by Dr. Prabhu Rajan, PT in Chrompet, Chennai, Rajan's Physiotherapy &amp; Pain Relief Centre was built on a foundational promise: treating the whole human being, not just a pain symptom on a prescription pad.
             </p>
             <p style="font-size:15px; line-height:1.65; color:#4A5568; margin-bottom:24px;">
-              Over 17 years of continuous clinical practice, Dr. Prabhu Rajan has spearheaded advanced conservative orthopedic rehabilitation in Chennai—serving as Vice Chairman of the All India Dorn Therapy Association (AIDTA) and pioneering non-surgical spinal realignments.
+              Over 17 years of continuous clinical practice, Dr. Prabhu Rajan has treated over 1L+ patients without surgery—combining Head Sports Physiotherapy, Integrated Manual Therapy, Acupuncture, Varmatherapy, and gentle Dorn spinal alignments.
             </p>
             
             <div style="display:flex; flex-wrap:wrap; gap:14px;">
@@ -672,10 +708,13 @@ def build_core_pages():
               <img src="{asset_prefix}images/dr_prabhu_rajan_profile.jpg" alt="Dr. Prabhu Rajan, PT" style="width:100%; height:440px; object-fit:cover; object-position:center 15%; display:block;" loading="eager"/>
               <div style="padding:18px 22px; background:#FFFFFF; border-top:1px solid #EEF2F4;">
                 <h4 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.24 !important; color:#233E85 !important; margin:0 0 4px 0;">
-                  Dr. Prabhu Rajan, PT (Dr. Prabhu R, PT)
+                  Dr. Prabhu Rajan, PT
                 </h4>
-                <p style="font-size:13px; color:#536B88; margin:0;">
-                  BPT &bull; MPT (Sports) &bull; Dr.Acu (Colombo) &bull; CDNT (USA) &bull; MIAP L-27944
+                <div style="font-size:13px; font-weight:700; color:#ED1D7F; margin-bottom:6px;">
+                  Founder, Head Sports Physio &amp; Integrated Manual Therapist
+                </div>
+                <p style="font-size:12.5px; color:#536B88; margin:0; line-height:1.5;">
+                  BPT, MPT (Sports), MD (AM), Dr.Acu, Dip MCP, Dip Varma, CDNT, CSMT, CEOMT, CKT, CCP, MIAP L-27944
                 </p>
               </div>
             </div>
@@ -690,10 +729,10 @@ def build_core_pages():
         <div style="text-align:center; max-width:720px; margin:0 auto 48px auto;">
           <div class="section-kicker">CLINICAL EXCELLENCE</div>
           <h2 class="heading-2" style="font-size:clamp(30px, 3.8vw, 44px); line-height:1.2 !important; margin:0 0 16px 0;">
-            Qualifications, Honors &amp; Leadership
+            Qualifications, Certifications &amp; Expertise
           </h2>
           <p class="section-subtitle">
-            Rigorous international and national training backed by 17 years of patient-first orthopedic experience.
+            Comprehensive national and international clinical credentials backed by 17 years of patient-first orthopedic care.
           </p>
         </div>
 
@@ -703,22 +742,22 @@ def build_core_pages():
               {SVG_AWARD}
             </div>
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.28 !important; color:#233E85 !important; margin-bottom:8px;">
-              Vice Chairman, AIDTA
+              Head Sports Physio (MPT Sports)
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Vice Chairman of the All India Dorn Therapy Association, training physiotherapists across India in gentle dynamic spinal realignment.
+              Master's degree in Sports Physiotherapy specializing in athletic injury kinematics, high-speed ligament strain rehabilitation, and return-to-sport protocols.
             </p>
           </div>
 
           <div class="bento-card reveal-blur stagger-2">
             <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
-              {SVG_ACTIVITY}
+              {SVG_SPINE}
             </div>
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.28 !important; color:#233E85 !important; margin-bottom:8px;">
-              MPT in Sports Physiotherapy (2013)
+              Integrated Manual Therapy (CSMT, CEOMT)
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Master's degree specializing in athletic injury kinematics, high-speed ligament strain rehabilitation, and return-to-sport protocols.
+              Certified in Spinal Manipulation Therapy, Evidence-Based Orthopedic Manual Therapy, and gentle dynamic Dorn alignment for long-lasting joint relief.
             </p>
           </div>
 
@@ -727,10 +766,10 @@ def build_core_pages():
               {SVG_NEEDLE}
             </div>
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.28 !important; color:#233E85 !important; margin-bottom:8px;">
-              Certified Dry Needling (CDNT, USA)
+              Certified Dry Needling &amp; Cupping (CDNT, CCP)
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Certified in myofascial trigger point dry needling under US curriculum, precision neuro-muscular release for deep knots.
+              Precision myofascial trigger point dry needling, kinesiology taping (CKT), and myofascial cupping therapy for stubborn muscle knots and fascia.
             </p>
           </div>
 
@@ -739,10 +778,10 @@ def build_core_pages():
               {SVG_SHIELD}
             </div>
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.28 !important; color:#233E85 !important; margin-bottom:8px;">
-              Doctor of Acupuncture (Dr.Acu, Colombo 2012)
+              MD (AM), Dr.Acu &amp; Dip. Varma
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              International clinical training in neuro-acupuncture and micro-meridian stimulation from Colombo, Sri Lanka.
+              Integrative training in Alternative Medicine, Acupuncture (Dr.Acu), Manipulative Chiropractic Practice (Dip MCP), and traditional Varmatherapy.
             </p>
           </div>
 
@@ -754,150 +793,33 @@ def build_core_pages():
               Life Member, IAP (L-27944)
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Registered life member of the Indian Association of Physiotherapists, upholding strict medical ethics and patient safety codes.
+              Registered life member of the Indian Association of Physiotherapists alongside MIAP-registered clinical leaders upholding strict medical ethics.
             </p>
           </div>
 
           <div class="bento-card reveal-blur stagger-6">
             <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
-              {SVG_HOME}
+              {SVG_ACTIVITY}
             </div>
             <h3 style="font-family:'Recoleta',Georgia,serif; font-size:18px; line-height:1.28 !important; color:#233E85 !important; margin-bottom:8px;">
-              Clinical Team &amp; Home Visits
+              Multi-Specialist Physiotherapy Team
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Co-supported by senior associate therapists including Dr. Ravi, PT (BPT), offering seamless in-clinic and at-home continuity.
+              Dedicated 5-doctor clinical unit covering pediatric, sports, neurological, and orthopedic manual rehabilitation under unified senior protocols.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-{get_cta_section(depth_prefix)}
-  </main>
-
-{get_global_footer(depth_prefix)}"""
-
-    # 2. PRICING & FEES
-    def render_pricing(depth_prefix):
-        asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-        home_link = depth_prefix if depth_prefix else "./"
-        if not home_link.endswith(('/', 'index.html')):
-            home_link = home_link + "index.html" if home_link else "./index.html"
-
-        return f"""{get_global_head(
-            "Transparent Consultation & Treatment Pricing | Rajan's Physio Chromepet",
-            "Clear, honest pricing at Rajan's Physiotherapy Centre Chromepet. Initial consultation ₹600, treatment sessions ₹400-₹800, home visits ₹800-₹1,200.",
-            asset_prefix
-        )}
-{get_global_nav(depth_prefix, "pricing")}
-
-  <main>
-    <!-- HERO SECTION -->
-    <section class="section section--hero" style="background:#FAF6EE; padding:60px 0 64px 0;">
-      <div class="container w-container">
-        <!-- BREADCRUMB -->
-        <div style="font-size:12px; font-weight:600; letter-spacing:0.8px; text-transform:uppercase; margin-bottom:18px; color:#536B88; display:flex; align-items:center; gap:8px;">
-          <a href="{home_link}" style="color:#536B88; text-decoration:none;">Home</a>
-          <span>/</span>
-          <span style="color:#233E85; font-weight:700;">Pricing &amp; Consultation Fees</span>
-        </div>
-
-        <div style="text-align:center; max-width:760px; margin:0 auto 48px auto;">
-          <div class="clinic-badge">
-            {SVG_CHECK} Transparent &bull; No Hidden Charges &bull; Fair Healthcare
-          </div>
-          <h1 class="heading-1" style="font-size:clamp(32px, 4vw, 44px); line-height:1.18 !important; margin-bottom:16px;">
-            Honest, transparent clinical fees.
-          </h1>
-          <p class="section-subtitle">
-            We believe world-class conservative physiotherapy should be accessible and predictable. You will always know what treatment involves and what it costs upfront.
-          </p>
-        </div>
-
-        <!-- 3 PRICING TIERS -->
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:28px; margin-bottom:48px;">
-          <!-- TIER 1 -->
-          <div class="service-card reveal-blur stagger-1" style="padding:32px; background:#FFFFFF;">
-            <div>
-              <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#536B88; margin-bottom:8px;">FIRST VISIT</div>
-              <h3 style="font-family:'Recoleta',Georgia,serif; font-size:24px; line-height:1.24 !important; color:#233E85 !important; margin-bottom:12px;">Initial Assessment</h3>
-              <div style="display:flex; align-items:baseline; gap:6px; margin-bottom:16px;">
-                <span data-counter="600" data-prefix="₹" style="font-family:'Recoleta',Georgia,serif; font-size:38px; font-weight:700; color:#233E85;">&#8377;600</span>
-                <span style="font-size:13px; color:#718096;">/ comprehensive consult</span>
-              </div>
-              <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:20px;">
-                Complete 45-minute clinical evaluation directly by Dr. Prabhu Rajan, PT. Includes orthopedic tests, spinal posture check &amp; treatment plan.
-              </p>
-              <ul style="list-style:none; padding:0; margin:0 0 24px 0; font-size:13.5px; line-height:2.1; color:#4A5568;">
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Full biomechanical movement test</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Spine, pelvic &amp; limb alignment check</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Review of X-rays / MRI reports</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} First day pain-relief modality</li>
-              </ul>
-            </div>
-            <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20book%20an%20initial%20consultation" target="_blank" class="btn-primary" style="justify-content:center;">
-              Book Initial Visit
-            </a>
-          </div>
-
-          <!-- TIER 2: POPULAR -->
-          <div class="service-card reveal-blur stagger-2" style="padding:32px; background:#233E85; color:#FBF5E9; border-color:#233E85; ">
-            <div>
-              <div style="display:inline-block; background:#FEFCBF; color:#744210; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; padding:3px 10px; border-radius:20px; margin-bottom:8px;">MOST COMMON</div>
-              <h3 style="font-family:'Recoleta',Georgia,serif; font-size:24px; line-height:1.24 !important; color:#FBF5E9 !important; margin-bottom:12px;">Therapy Session</h3>
-              <div style="display:flex; align-items:baseline; gap:6px; margin-bottom:16px;">
-                <span style="font-family:'Recoleta',Georgia,serif; font-size:38px; font-weight:700; color:#FBF5E9;">&#8377;400 &ndash; &#8377;800</span>
-                <span style="font-size:13px; color:#EEF3FA;">/ session</span>
-              </div>
-              <p style="font-size:14px; line-height:1.6; color:#EEF3FA; margin-bottom:20px;">
-                Personalized hands-on therapy session integrating advanced modalities (Laser, Dorn alignment, Shockwave, Dry Needling, IFT).
-              </p>
-              <ul style="list-style:none; padding:0; margin:0 0 24px 0; font-size:13.5px; line-height:2.1; color:#FBF5E9;">
-                <li style="display:flex; align-items:center; gap:8px;"><span style="color:#FEFCBF;">{SVG_CHECK}</span> 40 &ndash; 60 mins 1-on-1 care</li>
-                <li style="display:flex; align-items:center; gap:8px;"><span style="color:#FEFCBF;">{SVG_CHECK}</span> Targeted physical modalities included</li>
-                <li style="display:flex; align-items:center; gap:8px;"><span style="color:#FEFCBF;">{SVG_CHECK}</span> Dorn spinal mobilization &amp; stretching</li>
-                <li style="display:flex; align-items:center; gap:8px;"><span style="color:#FEFCBF;">{SVG_CHECK}</span> Progress tracking every session</li>
-              </ul>
-            </div>
-            <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20schedule%20a%20therapy%20session" target="_blank" class="btn-whatsapp" style="justify-content:center; background:#FEFCBF; color:#233E85 !important;">
-              {SVG_WHATSAPP} Schedule Session
-            </a>
-          </div>
-
-          <!-- TIER 3: HOME VISITS -->
-          <div class="service-card reveal-blur stagger-3" style="padding:32px; background:#FFFFFF;">
-            <div>
-              <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#536B88; margin-bottom:8px;">DOORSTEP CARE</div>
-              <h3 style="font-family:'Recoleta',Georgia,serif; font-size:24px; line-height:1.24 !important; color:#233E85 !important; margin-bottom:12px;">In-Home Visit</h3>
-              <div style="display:flex; align-items:baseline; gap:6px; margin-bottom:16px;">
-                <span style="font-family:'Recoleta',Georgia,serif; font-size:38px; font-weight:700; color:#233E85;">&#8377;800 &ndash; &#8377;1,200</span>
-                <span style="font-size:13px; color:#718096;">/ visit</span>
-              </div>
-              <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:20px;">
-                Doctor-supervised home physiotherapy for post-surgery, bedridden, stroke, or elderly patients in Chromepet, Pallavaram &amp; Tambaram.
-              </p>
-              <ul style="list-style:none; padding:0; margin:0 0 24px 0; font-size:13.5px; line-height:2.1; color:#4A5568;">
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Bedside clinical rehabilitation</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Portable ultrasound &amp; electrotherapy</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Gait training &amp; transfer assistance</li>
-                <li style="display:flex; align-items:center; gap:8px;">{SVG_CHECK} Family &amp; caregiver coaching</li>
-              </ul>
-            </div>
-            <a href="home-physiotherapy.html" class="btn-secondary" style="justify-content:center;">
-              Explore Home Visits
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+{render_doctors_section(asset_prefix, "#FAF6EE")}
 
 {get_cta_section(depth_prefix)}
   </main>
 
 {get_global_footer(depth_prefix)}"""
 
-    # 3. FAQ PAGE
+    # 2. FAQ PAGE
     def render_faq(depth_prefix):
         asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
         home_link = depth_prefix if depth_prefix else "./"
@@ -905,8 +827,8 @@ def build_core_pages():
             home_link = home_link + "index.html" if home_link else "./index.html"
 
         return f"""{get_global_head(
-            "Frequently Asked Clinical Questions | Rajan's Physio Chromepet",
-            "Get detailed answers to common clinical questions about physiotherapy, Dorn spinal alignment, laser therapy, home visits, and appointments at Rajan's Physio.",
+            "Frequently Asked Clinical Questions | Rajan's Physio Chrompet",
+            "Get detailed answers to common clinical questions about physiotherapy, Dorn spinal alignment, laser therapy, clinic hours, and appointments at Rajan's Physio.",
             asset_prefix
         )}
 {get_global_nav(depth_prefix, "faq")}
@@ -946,7 +868,7 @@ def build_core_pages():
           </div>
           <div class="faq-item reveal-blur">
             <div class="faq-q"><span>How many sessions will I need before I see results?</span><span class="faq-icon">+</span></div>
-            <div class="faq-a">Many patients experience significant relief after the very first or second session. Acute muscle spasms or recent sprains often resolve in 3 to 5 sessions. Chronic degenerative conditions, such as severe lumbar disc bulges or frozen shoulder, usually require 6 to 10 sessions combined with home exercises.</div>
+            <div class="faq-a">Many patients experience significant relief after the very first or second session. Acute muscle spasms or recent sprains often resolve in 3 to 5 sessions. Chronic degenerative conditions, such as severe lumbar disc bulges or frozen shoulder, usually require 6 to 10 sessions combined with clinic therapy and guided exercises.</div>
           </div>
           <div class="faq-item reveal-blur">
             <div class="faq-q"><span>What should I wear for my physiotherapy consultation?</span><span class="faq-icon">+</span></div>
@@ -957,8 +879,8 @@ def build_core_pages():
             <div class="faq-a">Absolutely. Our treatments are tailored to bone density and medical history. We utilize gentle Dorn alignments without thrusts, soothing therapeutic ultrasound, scanning laser, and gentle joint mobilization that are 100% safe for elderly patients.</div>
           </div>
           <div class="faq-item reveal-blur">
-            <div class="faq-q"><span>How do I book an in-home physiotherapy visit?</span><span class="faq-icon">+</span></div>
-            <div class="faq-a">Simply message or call us at +91 90426 12895. Provide your address and patient condition. We service Chromepet, Pallavaram, Tambaram, Chitlapakkam, and Hasthinapuram.</div>
+            <div class="faq-q"><span>What are the clinic working hours and how do I book an appointment?</span><span class="faq-icon">+</span></div>
+            <div class="faq-a">We are open Monday to Friday from 9:30 AM to 8:00 PM, Saturday from 9:00 AM to 5:00 PM, and closed on Sundays. Message us on WhatsApp at +91 90426 12895 or call +91 90426 12895 / +91 98405 12895 to book your evaluation at our Nagappa Nagar, Chrompet clinic.</div>
           </div>
         </div>
       </div>
@@ -1076,8 +998,6 @@ def build_core_pages():
     core_files = [
         ("about.html", render_about("")),
         (os.path.join("about", "index.html"), render_about("../")),
-        ("pricing.html", render_pricing("")),
-        (os.path.join("pricing", "index.html"), render_pricing("../")),
         ("faq.html", render_faq("")),
         (os.path.join("faq", "index.html"), render_faq("../")),
         ("free-assessment.html", render_checker("")),
@@ -1107,8 +1027,8 @@ def build_everything():
     # 2. Core Pages
     build_core_pages()
 
-    # 3. 10 Specialized Clinical & Contact Pages
-    print("Generating 10 specialized service & contact pages...")
+    # 3. 8 Specialized Clinical & Contact Pages
+    print("Generating specialized service & contact pages...")
     for s in SERVICES_DATA:
         slug = s["slug"]
         root_html = render_service_page(s, "")

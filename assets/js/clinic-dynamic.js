@@ -102,6 +102,8 @@
     var isDecimal = target % 1 !== 0;
     var prefix = el.getAttribute('data-prefix') || '';
     var suffix = el.getAttribute('data-suffix') || '';
+    var animSuffix = el.getAttribute('data-anim-suffix') || suffix;
+    var finalText = el.getAttribute('data-final') || '';
 
     if (!suffix) {
       var raw = el.innerText.trim();
@@ -121,17 +123,18 @@
       var easeOut = 1 - Math.pow(1 - progress, 3);
       var current = target * easeOut;
 
-      if (isDecimal) {
-        el.innerText = prefix + current.toFixed(1) + suffix;
-      } else {
-        var rounded = Math.floor(current);
-        el.innerText = prefix + rounded.toLocaleString() + suffix;
-      }
-
       if (progress < 1) {
+        if (isDecimal) {
+          el.innerText = prefix + current.toFixed(1) + animSuffix;
+        } else {
+          var rounded = Math.floor(current);
+          el.innerText = prefix + rounded.toLocaleString() + animSuffix;
+        }
         requestAnimationFrame(step);
       } else {
-        if (isDecimal) {
+        if (finalText) {
+          el.innerText = finalText;
+        } else if (isDecimal) {
           el.innerText = prefix + target.toFixed(1) + suffix;
         } else {
           el.innerText = prefix + Math.floor(target).toLocaleString() + suffix;

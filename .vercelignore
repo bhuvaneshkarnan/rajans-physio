@@ -1,6 +1,8 @@
 Clinic-Photo/
+Doctors/
 extracted_data/
 scripts/
 *.ARW
 *.arw
 clinic logo.jpg
+gdoc_export.html

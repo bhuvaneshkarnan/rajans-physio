@@ -14,9 +14,7 @@ SERVICE_PAGES = {
     "cupping-iastm": "Cupping Therapy & IASTM Myofascial Release",
     "electrotherapy": "Electrotherapy & Therapeutic Ultrasound",
     "sports-rehabilitation": "Sports Injury Rehabilitation & Athletic Performance",
-    "home-physiotherapy": "In-Home Physiotherapy & Bedside Rehabilitation",
-    "about": "About Dr. Prabhu Rajan, PT & Clinical Team",
-    "pricing": "Transparent Clinical Pricing & Assessment Packages",
+    "about": "About Our Doctors & Clinical Team",
     "faq": "Frequently Asked Patient Questions",
     "contact": "Contact & Location - Chromepet, Chennai",
     "free-assessment": "Free Online Pain Assessment & Symptom Checker",
@@ -153,13 +151,13 @@ def generate_social_meta(rel_path):
     is_home = (rel_path in ["index.html", "./index.html"] or base_name in ["index", ""])
     
     if is_home:
-        page_title = "Rajan's Physiotherapy & Pain Relief Centre | Chromepet, Chennai (Since 2009)"
-        page_desc = "17+ Years of Clinical Excellence in Chromepet, Chennai. Over 15,000+ patients healed without surgery. Specializing in Dorn spinal therapy, high-power laser & shockwave rehabilitation. Practo 99% Recommended."
+        page_title = "Rajan's Physiotherapy & Pain Relief Centre | Chrompet, Chennai (Since 2009)"
+        page_desc = "17+ Years of Clinical Excellence in Chrompet, Chennai. Over 1L+ patients healed without surgery. Specializing in Dorn spinal therapy, high-power laser & shockwave rehabilitation. Practo 99% Recommended."
         page_url = f"{SITE_URL}/"
     else:
         label = SERVICE_PAGES.get(base_name, base_name.replace("-", " ").title())
         page_title = f"{label} | Rajan's Physiotherapy & Pain Relief Centre"
-        page_desc = f"Expert {label} at Rajan's Physiotherapy & Pain Relief Centre, Chromepet, Chennai. Led by Dr. Prabhu Rajan, PT (17+ Yrs Exp). Evidence-informed non-invasive care."
+        page_desc = f"Expert {label} at Rajan's Physiotherapy & Pain Relief Centre, Nagappa Nagar, Chrompet, Chennai. Led by Dr. Prabhu Rajan, PT & clinical physiotherapy team."
         page_url = f"{SITE_URL}/{base_name}.html"
 
     meta_block = f"""  <!-- PRIMARY SEARCH & SOCIAL META (WHATSAPP, FACEBOOK, TWITTER, LINKEDIN) -->
@@ -204,12 +202,11 @@ def generate_social_meta(rel_path):
     "logo": "{SITE_URL}/assets/images/clinic_logo.png",
     "@id": "{SITE_URL}/",
     "url": "{SITE_URL}/",
-    "telephone": "+919042612895",
-    "priceRange": "₹₹",
+    "telephone": ["+919042612895", "+919840512895"],
     "address": {{
       "@type": "PostalAddress",
-      "streetAddress": "No. 9 / 29C, 1st Cross Street, Nagappa Nagar / New Colony, Behind Chromepet Police Station",
-      "addressLocality": "Chromepet, Chennai",
+      "streetAddress": "No: 9, 1st Cross Street, Nagappa Nagar",
+      "addressLocality": "Chrompet, Chennai",
       "postalCode": "600044",
       "addressRegion": "Tamil Nadu",
       "addressCountry": "IN"
@@ -224,7 +221,7 @@ def generate_social_meta(rel_path):
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         "opens": "09:30",
-        "closes": "20:30"
+        "closes": "20:00"
       }},
       {{
         "@type": "OpeningHoursSpecification",
