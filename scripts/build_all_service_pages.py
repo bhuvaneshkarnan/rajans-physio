@@ -521,7 +521,7 @@ def render_contact_page(depth_prefix):
         home_link = home_link + "index.html" if home_link else "./index.html"
 
     title = "Contact & Clinic Location | Rajan's Physiotherapy Chrompet Chennai"
-    desc = "Visit Rajan's Physiotherapy & Pain Relief Centre at No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044. Call +91 90426 12895 or +91 98405 12895."
+    desc = "Visit Rajan's Physiotherapy & Pain Relief Centre at No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044. Call +91 90426 12895."
 
     return f"""{get_global_head(title, desc, asset_prefix)}
 {get_global_nav(depth_prefix, "contact")}
@@ -578,8 +578,7 @@ def render_contact_page(depth_prefix):
               Phone &amp; WhatsApp
             </h3>
             <p style="font-size:14.5px; line-height:1.6 !important; color:#4A5568 !important; margin-bottom:14px;">
-              <strong>Primary Phone:</strong> <a href="tel:9042612895" style="color:#233E85; font-weight:600; text-decoration:none;">+91 90426 12895</a><br>
-              <strong>Alternate Phone:</strong> <a href="tel:9840512895" style="color:#233E85; font-weight:600; text-decoration:none;">+91 98405 12895</a><br>
+              <strong>Phone:</strong> <a href="tel:9042612895" style="color:#233E85; font-weight:600; text-decoration:none;">+91 90426 12895</a><br>
               <strong>WhatsApp:</strong> <a href="https://wa.me/919042612895" target="_blank" style="color:#25D366; font-weight:600; text-decoration:none;">+91 90426 12895</a>
             </p>
             <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" class="btn-whatsapp" style="font-size:13px; padding:8px 18px;">
@@ -654,7 +653,7 @@ def render_contact_page(depth_prefix):
               </div>
               <div>
                 <label style="display:block; font-size:13px; font-weight:600; color:#233E85; margin-bottom:6px;">Phone Number *</label>
-                <input type="tel" id="c_phone" required placeholder="e.g. 98405 12895" style="width:100%; padding:12px 16px; border:1px solid #CBD5E0; border-radius:10px; font-size:14px; outline:none;"/>
+                <input type="tel" id="c_phone" required placeholder="Enter your 10-digit mobile number" style="width:100%; padding:12px 16px; border:1px solid #CBD5E0; border-radius:10px; font-size:14px; outline:none;"/>
               </div>
               <div>
                 <label style="display:block; font-size:13px; font-weight:600; color:#233E85; margin-bottom:6px;">Pain Area / Symptoms *</label>

@@ -880,7 +880,7 @@ def build_core_pages():
           </div>
           <div class="faq-item reveal-blur">
             <div class="faq-q"><span>What are the clinic working hours and how do I book an appointment?</span><span class="faq-icon">+</span></div>
-            <div class="faq-a">We are open Monday to Friday from 9:30 AM to 8:00 PM, Saturday from 9:00 AM to 5:00 PM, and closed on Sundays. Message us on WhatsApp at +91 90426 12895 or call +91 90426 12895 / +91 98405 12895 to book your evaluation at our Nagappa Nagar, Chrompet clinic.</div>
+            <div class="faq-a">We are open Monday to Friday from 9:30 AM to 8:00 PM, Saturday from 9:00 AM to 5:00 PM, and closed on Sundays. Message us on WhatsApp or call +91 90426 12895 to book your evaluation at our Nagappa Nagar, Chrompet clinic.</div>
           </div>
         </div>
       </div>

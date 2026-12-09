@@ -729,7 +729,7 @@ def generate_homepage_html(depth_prefix=''):
           </p>
           <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:8px; display:flex; align-items:center; gap:8px;">
             {SVG_PHONE}
-            <span><strong>Phone:</strong> <a href="tel:9042612895" style="color:#19535F; font-weight:600;">+91 90426 12895</a> / <a href="tel:9840512895" style="color:#19535F;">98405 12895</a></span>
+            <span><strong>Phone:</strong> <a href="tel:9042612895" style="color:#19535F; font-weight:600;">+91 90426 12895</a></span>
           </p>
           <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:8px; display:flex; align-items:center; gap:8px;">
             <span style="color:#25D366;">{SVG_WHATSAPP}</span>

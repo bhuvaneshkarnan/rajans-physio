@@ -158,7 +158,7 @@ def get_footer(depth_prefix):
               <em style="font-size:12px; color:#718096;">(Behind Chromepet Police Station / Shastri Colony)</em>
             </p>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:8px;">
-              📞 <strong>Phone:</strong> <a href="tel:9042612895" style="color:#19535F; font-weight:600;">+91 90426 12895</a> / <a href="tel:9840512895" style="color:#19535F;">98405 12895</a>
+              📞 <strong>Phone:</strong> <a href="tel:9042612895" style="color:#19535F; font-weight:600;">+91 90426 12895</a>
             </p>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin-bottom:8px;">
               💬 <strong>WhatsApp:</strong> <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20consult%20regarding%20physiotherapy" target="_blank" style="color:#25D366; font-weight:600;">+91 90426 12895</a>

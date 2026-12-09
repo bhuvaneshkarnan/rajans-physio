@@ -202,7 +202,7 @@ def generate_social_meta(rel_path):
     "logo": "{SITE_URL}/assets/images/clinic_logo.png",
     "@id": "{SITE_URL}/",
     "url": "{SITE_URL}/",
-    "telephone": ["+919042612895", "+919840512895"],
+    "telephone": "+919042612895",
     "address": {{
       "@type": "PostalAddress",
       "streetAddress": "No: 9, 1st Cross Street, Nagappa Nagar",
