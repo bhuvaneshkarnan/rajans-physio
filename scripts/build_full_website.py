@@ -168,7 +168,7 @@ def get_global_footer(depth_prefix):
           </p>
           <p style="font-size:14px; line-height:1.55; color:#4A5568; margin-bottom:12px;">
             <strong>Timings:</strong> Mon&ndash;Fri: 9:30 AM &ndash; 8:00 PM<br>
-            <span style="font-size:12.5px; color:#536B88;">Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday</span>
+            Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday
           </p>
           <a href="{depth_prefix}contact.html" style="font-size:13px; font-weight:700; color:#233E85; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
             View Map &amp; Directions &rarr;
