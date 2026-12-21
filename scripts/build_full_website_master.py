@@ -29,28 +29,16 @@ DOCTORS_TEAM = [
         "img": "dr_bhavani_g.jpg",
     },
     {
-        "name": "Dr. Kousalya.M, PT",
-        "role": "Senior Physiotherapist &amp; Manual Therapist",
-        "creds": "BPT, CDNT, CSMT, CEOMT",
-        "img": "dr_kousalya_m.jpg",
-    },
-    {
         "name": "Dr. Rasica. R, PT",
         "role": "Senior Clinical Physiotherapist",
         "creds": "BPT, Dip.Acupuncture, CDNT, CSMT, CEOMT, CCP, MIAP L-74462",
         "img": "dr_rasica_r.jpg",
     },
-    {
-        "name": "Dr. Nethra, PT",
-        "role": "Clinical Physiotherapist",
-        "creds": "BPT",
-        "img": "dr_nethra.jpg",
-    },
 ]
 
 
 def render_doctors_section(asset_prefix, bg_color="#FFFFFF"):
-    """Render balanced 5-specialist clinical team grid using Doctors/ portraits."""
+    """Render balanced 3-specialist clinical team grid using Doctors/ portraits."""
     cards_html = ""
     for idx, doc in enumerate(DOCTORS_TEAM, start=1):
         stagger = f"stagger-{(idx % 6) or 6}"
@@ -805,7 +793,7 @@ def build_core_pages():
               Multi-Specialist Physiotherapy Team
             </h3>
             <p style="font-size:14px; line-height:1.6; color:#4A5568; margin:0;">
-              Dedicated 5-doctor clinical unit covering pediatric, sports, neurological, and orthopedic manual rehabilitation under unified senior protocols.
+              Dedicated 3-doctor clinical unit covering pediatric, sports, neurological, and orthopedic manual rehabilitation under unified senior protocols.
             </p>
           </div>
         </div>

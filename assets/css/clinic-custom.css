@@ -694,7 +694,7 @@ p, .text, .body-text {
   }
 }
 
-/* Meet Our Doctors & Clinical Team Grid (Clean Centered 3 + 2 Layout on Desktop) */
+/* Meet Our Doctors & Clinical Team Grid (Clean Centered 3-Column Row on Desktop) */
 .doctors-grid {
   display: flex;
   flex-wrap: wrap;

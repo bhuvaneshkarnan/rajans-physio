@@ -64,7 +64,7 @@ draw.rounded_rectangle(doc_box, radius=18, fill='#FFFFFF', outline='#DCE5F5', wi
 draw.text((90, 402), "Founder & Head Sports Physio:", fill='#ED1D7F', font=ImageFont.truetype(font_bold_path, 14))
 draw.text((90, 428), "Dr. Prabhu Rajan, PT", fill='#233E85', font=font_sm_bold)
 draw.text((90, 458), "MPT (Sports), MD (AM), Dr.Acu", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 14))
-draw.text((90, 484), "MIAP L-27944 | Team of 5 Doctors", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 14))
+draw.text((90, 484), "MIAP L-27944 | Team of 3 Doctors", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 14))
 draw.text((90, 522), "+91 90426 12895", fill='#233E85', font=ImageFont.truetype(font_bold_path, 15))
 
 # Trust & Address box on right

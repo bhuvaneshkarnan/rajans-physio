@@ -38,9 +38,7 @@ def run():
     doctor_map = [
         ('Dr Prabhu Rajan,PT.jpeg', 'dr_prabhu_rajan_profile.jpg'),
         ('Dr. BHAVANI.G ,PT.jpeg', 'dr_bhavani_g.jpg'),
-        ('Dr. Kousalya.M, PT.jpeg', 'dr_kousalya_m.jpg'),
         ('Dr. Rasica. R, PT.jpeg', 'dr_rasica_r.jpg'),
-        ('Dr .NETHRA.,PT.png', 'dr_nethra.jpg'),
     ]
 
     for src, dest in doctor_map:
