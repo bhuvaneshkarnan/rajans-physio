@@ -34,11 +34,17 @@ DOCTORS_TEAM = [
         "creds": "BPT, Dip.Acupuncture, CDNT, CSMT, CEOMT, CCP, MIAP L-74462",
         "img": "dr_rasica_r.jpg",
     },
+    {
+        "name": "SP. Vijaykumar",
+        "role": "Admin &amp; Front Office",
+        "creds": "B.Com",
+        "img": "sp_vijaykumar.jpg",
+    },
 ]
 
 
 def render_doctors_section(asset_prefix, bg_color="#FFFFFF"):
-    """Render balanced 3-specialist clinical team grid using Doctors/ portraits."""
+    """Render balanced clinical specialists & admin team grid."""
     cards_html = ""
     for idx, doc in enumerate(DOCTORS_TEAM, start=1):
         stagger = f"stagger-{(idx % 6) or 6}"
