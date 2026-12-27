@@ -203,8 +203,12 @@ def generate_social_meta(rel_path):
   <meta name="twitter:image" content="{DEFAULT_OG_IMAGE}">
 
   <!-- Favicon & Mobile Icons -->
-  <link rel="shortcut icon" href="{SITE_URL}/assets/images/clinic_favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="{SITE_URL}/assets/images/clinic_logo.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#233E85">"""
 
     if is_home:
@@ -296,7 +300,7 @@ for rel_path in html_files:
         cleaned_head = re.sub(r'<meta[^>]+name=[\'"]twitter:[^>]+>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<meta[^>]+name=[\'"]theme-color[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<link[^>]+rel=[\'"]canonical[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
-        cleaned_head = re.sub(r'<link[^>]+rel=[\'"](?:shortcut icon|apple-touch-icon|icon)[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
+        cleaned_head = re.sub(r'<link[^>]+rel=[\'"](?:shortcut icon|apple-touch-icon|icon|manifest)[\'"][^>]*>', '', cleaned_head, flags=re.IGNORECASE)
         cleaned_head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', cleaned_head, flags=re.DOTALL)
         
         new_meta = generate_social_meta(rel_path)
