@@ -16,4 +16,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://rajans-physio.vercel.app/sitemap.xml
+Sitemap: https://rajansphysio.in/sitemap.xml

@@ -1,7 +1,7 @@
 import os
 import re
 
-SITE_URL = "https://rajans-physio.vercel.app"
+SITE_URL = "https://rajansphysio.in"
 DEFAULT_OG_IMAGE = f"{SITE_URL}/assets/images/og-share-card.jpg"
 
 HTML_DIR = "."
@@ -149,7 +149,19 @@ def generate_social_meta(rel_path):
     if base_name == "index" and os.path.dirname(rel_path) != "":
         base_name = os.path.basename(os.path.dirname(rel_path))
     
-    is_home = (rel_path in ["index.html", "./index.html"] or base_name in ["index", ""])
+    norm_rel = rel_path.replace("\\", "/")
+    if norm_rel.startswith("./"):
+        norm_rel = norm_rel[2:]
+    if norm_rel.endswith("/index.html"):
+        clean_path = norm_rel[:-11]
+    elif norm_rel == "index.html":
+        clean_path = ""
+    elif norm_rel.endswith(".html"):
+        clean_path = norm_rel[:-5]
+    else:
+        clean_path = norm_rel
+
+    is_home = (clean_path == "")
     
     if is_home:
         page_title = "Rajan's Physiotherapy & Pain Relief Centre | Chrompet, Chennai (Since 2009)"
@@ -158,12 +170,12 @@ def generate_social_meta(rel_path):
     elif base_name == "firefly-speech-language-therapy":
         page_title = "Firefly Speech &amp; Language Therapy | Rajan's Physiotherapy &amp; Pain Relief Centre"
         page_desc = "Firefly Speech &amp; Language Therapy led by Ms. Arya. G (BASLP, MSc. Speech Language Pathology, RCI CRR No. A42028), Associate Professor, Faculty of Audiology and Speech Language Pathology."
-        page_url = f"{SITE_URL}/firefly-speech-language-therapy.html"
+        page_url = f"{SITE_URL}/firefly-speech-language-therapy"
     else:
         label = SERVICE_PAGES.get(base_name, base_name.replace("-", " ").title())
         page_title = f"{label} | Rajan's Physiotherapy & Pain Relief Centre"
         page_desc = f"Expert {label} at Rajan's Physiotherapy & Pain Relief Centre, Nagappa Nagar, Chrompet, Chennai. Led by Dr. Prabhu Rajan, PT & clinical physiotherapy team."
-        page_url = f"{SITE_URL}/{base_name}.html"
+        page_url = f"{SITE_URL}/{clean_path}"
 
     meta_block = f"""  <!-- PRIMARY SEARCH & SOCIAL META (WHATSAPP, FACEBOOK, TWITTER, LINKEDIN) -->
   <title>{page_title}</title>

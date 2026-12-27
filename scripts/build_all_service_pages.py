@@ -353,9 +353,7 @@ print(f"Loaded {len(SERVICES_DATA)} specialized clinical services.")
 
 def render_service_page(service, depth_prefix):
     asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-    home_link = depth_prefix if depth_prefix else "./"
-    if not home_link.endswith(('/', 'index.html')):
-        home_link = home_link + "index.html" if home_link else "./index.html"
+    home_link = "/"
     
     # Generate conditions grid
     conditions_html = ""
@@ -618,9 +616,7 @@ def render_service_page(service, depth_prefix):
 # Contact Page Generator
 def render_contact_page(depth_prefix):
     asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-    home_link = depth_prefix if depth_prefix else "./"
-    if not home_link.endswith(('/', 'index.html')):
-        home_link = home_link + "index.html" if home_link else "./index.html"
+    home_link = "/"
 
     title = "Contact & Clinic Location | Rajan's Physiotherapy Chrompet Chennai"
     desc = "Visit Rajan's Physiotherapy & Pain Relief Centre at No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044. Call +91 90426 12895."

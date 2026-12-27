@@ -73,7 +73,7 @@ draw.rounded_rectangle(trust_box, radius=18, fill='#FFFFFF', outline='#DCE5F5', 
 draw.text((445, 406), "Practo 99% Recommended (513+ Ratings)  |  Justdial 4.9 Stars (730+ Reviews)", fill='#233E85', font=ImageFont.truetype(font_bold_path, 16))
 draw.text((445, 446), "Address: No: 9, 1st Cross Street, Nagappa Nagar, Chrompet, Chennai 600044", fill='#4A5568', font=ImageFont.truetype(font_reg_path, 15))
 draw.text((445, 480), "Mon-Fri: 9:30 AM - 8:00 PM  |  Sat: 9:00 AM - 5:00 PM  |  Sun: Holiday", fill='#718096', font=ImageFont.truetype(font_reg_path, 15))
-draw.text((445, 522), "rajans-physio.vercel.app   |   Integrated Manual Therapy & Rehab", fill='#233E85', font=font_sm_bold)
+draw.text((445, 522), "rajansphysio.in   |   Integrated Manual Therapy & Rehab", fill='#233E85', font=font_sm_bold)
 
 out_jpg = os.path.join('assets', 'images', 'og-share-card.jpg')
 out_png = os.path.join('assets', 'images', 'og-share-card.png')

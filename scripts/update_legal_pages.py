@@ -50,9 +50,7 @@ def update_legal_page(slug, title, desc):
 
     def render(depth_prefix):
         asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-        home_link = depth_prefix if depth_prefix else "./"
-        if not home_link.endswith(('/', 'index.html')):
-            home_link = home_link + "index.html" if home_link else "./index.html"
+        home_link = "/"
 
         # Fix relative image/css links inside content_inner
         inner = content_inner

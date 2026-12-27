@@ -188,7 +188,7 @@ def render_homepage():
 
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:24px;">
           <!-- CARD 1 -->
-          <a href="dorn-spinal-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/dorn-spinal-therapy" style="text-decoration:none; color:inherit;">
             <div class="service-card reveal-blur stagger-1">
               <div>
                 <div style="width:48px; height:48px; border-radius:12px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
@@ -209,7 +209,7 @@ def render_homepage():
           </a>
 
           <!-- CARD 2 -->
-          <a href="laser-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/laser-therapy" style="text-decoration:none; color:inherit;">
             <div class="service-card reveal-blur stagger-2">
               <div>
                 <div style="width:48px; height:48px; border-radius:12px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
@@ -230,7 +230,7 @@ def render_homepage():
           </a>
 
           <!-- CARD 3 -->
-          <a href="shockwave-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/shockwave-therapy" style="text-decoration:none; color:inherit;">
             <div class="service-card reveal-blur stagger-3">
               <div>
                 <div style="width:48px; height:48px; border-radius:12px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
@@ -251,7 +251,7 @@ def render_homepage():
           </a>
 
           <!-- CARD 4 -->
-          <a href="sports-rehabilitation.html" style="text-decoration:none; color:inherit;">
+          <a href="/sports-rehabilitation" style="text-decoration:none; color:inherit;">
             <div class="service-card reveal-blur stagger-4">
               <div>
                 <div style="width:48px; height:48px; border-radius:12px; background:#EEF3FA; display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
@@ -289,7 +289,7 @@ def render_homepage():
 
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:24px;">
           <!-- M1 -->
-          <a href="laser-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/laser-therapy" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-1">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -309,7 +309,7 @@ def render_homepage():
           </a>
 
           <!-- M2 -->
-          <a href="shockwave-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/shockwave-therapy" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-2">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -329,7 +329,7 @@ def render_homepage():
           </a>
 
           <!-- M3 -->
-          <a href="dorn-spinal-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/dorn-spinal-therapy" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-3">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -349,7 +349,7 @@ def render_homepage():
           </a>
 
           <!-- M4 -->
-          <a href="dry-needling.html" style="text-decoration:none; color:inherit;">
+          <a href="/dry-needling" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-4">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -369,7 +369,7 @@ def render_homepage():
           </a>
 
           <!-- M5 -->
-          <a href="tecar-therapy.html" style="text-decoration:none; color:inherit;">
+          <a href="/tecar-therapy" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-5">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -389,7 +389,7 @@ def render_homepage():
           </a>
 
           <!-- M6 -->
-          <a href="cupping-iastm.html" style="text-decoration:none; color:inherit;">
+          <a href="/cupping-iastm" style="text-decoration:none; color:inherit;">
             <div class="bento-card reveal-blur stagger-6">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
                 <div style="width:40px; height:40px; border-radius:10px; background:#EEF3FA; display:flex; align-items:center; justify-content:center;">
@@ -410,7 +410,7 @@ def render_homepage():
         </div>
 
         <!-- FEATURED SPECIALTY SERVICE: FIREFLY SPEECH & LANGUAGE THERAPY -->
-        <a href="firefly-speech-language-therapy.html" style="text-decoration:none; color:inherit; display:block; margin-top:24px;">
+        <a href="/firefly-speech-language-therapy" style="text-decoration:none; color:inherit; display:block; margin-top:24px;">
           <div class="bento-card reveal-blur" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; border:1px solid #DCE5F5;">
             <div style="flex:1 1 320px;">
               <div style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
@@ -603,7 +603,7 @@ def render_homepage():
         </div>
 
         <div style="text-align:center; margin-top:32px;">
-          <a href="contact.html" class="btn-secondary">
+          <a href="/contact" class="btn-secondary">
             View Clinic Location &amp; Directions &rarr;
           </a>
         </div>
@@ -681,9 +681,7 @@ def build_core_pages():
     # 1. ABOUT US
     def render_about(depth_prefix):
         asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-        home_link = depth_prefix if depth_prefix else "./"
-        if not home_link.endswith(('/', 'index.html')):
-            home_link = home_link + "index.html" if home_link else "./index.html"
+        home_link = "/"
             
         return f"""{get_global_head(
             "About Our Doctors & Team | Rajan's Physiotherapy Centre Chrompet Chennai",
@@ -847,9 +845,7 @@ def build_core_pages():
     # 2. FAQ PAGE
     def render_faq(depth_prefix):
         asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-        home_link = depth_prefix if depth_prefix else "./"
-        if not home_link.endswith(('/', 'index.html')):
-            home_link = home_link + "index.html" if home_link else "./index.html"
+        home_link = "/"
 
         return f"""{get_global_head(
             "Frequently Asked Clinical Questions | Rajan's Physio Chrompet",
@@ -919,9 +915,7 @@ def build_core_pages():
     # 4. FREE PAIN ASSESSMENT / CHECKER
     def render_checker(depth_prefix):
         asset_prefix = f"{depth_prefix}assets/" if depth_prefix else "assets/"
-        home_link = depth_prefix if depth_prefix else "./"
-        if not home_link.endswith(('/', 'index.html')):
-            home_link = home_link + "index.html" if home_link else "./index.html"
+        home_link = "/"
 
         return f"""{get_global_head(
             "Free Online Pain Assessment & Symptom Checker | Rajan's Physio",

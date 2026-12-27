@@ -1,7 +1,7 @@
 import glob
 from datetime import datetime
 
-base = "https://rajans-physio.vercel.app"
+base = "https://rajansphysio.in"
 excluded = {
     "404.html", "gdoc_export.html", "blog.html",
     "medical-terms.html", "membership-terms.html",
@@ -12,7 +12,8 @@ lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.si
 
 today = datetime.now().strftime("%Y-%m-%d")
 for h in sorted(htmls):
-    url = f"{base}/{h}" if h != "index.html" else f"{base}/"
+    slug = h[:-5] if h.endswith(".html") else h
+    url = f"{base}/{slug}" if h != "index.html" else f"{base}/"
     prio = "1.0" if h == "index.html" else ("0.8" if "therapy" in h or "rehabilitation" in h else "0.6")
     lines.append(f"  <url>\n    <loc>{url}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>")
 

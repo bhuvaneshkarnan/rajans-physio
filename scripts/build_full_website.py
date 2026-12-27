@@ -31,7 +31,7 @@ SVG_SPEECH = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke
 
 def get_global_head(title, desc, asset_prefix):
     return f"""<!DOCTYPE html>
-<html data-wf-domain="rajansphysio.com" lang="en">
+<html data-wf-domain="rajansphysio.in" lang="en">
 <head>
   <meta charset="utf-8"/>
   <title>{title}</title>
@@ -54,9 +54,7 @@ def get_global_nav(depth_prefix, active_item):
     checker_act = "w--current" if active_item == "checker" else ""
     contact_act = "w--current" if active_item == "contact" else ""
 
-    home_link = depth_prefix if depth_prefix else "./"
-    if not home_link.endswith(('/', 'index.html')):
-        home_link = home_link + "index.html" if home_link else "./index.html"
+    home_link = "/"
 
     return f"""  <header>
     <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
@@ -74,7 +72,7 @@ def get_global_nav(depth_prefix, active_item):
         <!-- NAV LINKS (Cleanly controlled via CSS for Desktop & Mobile) -->
         <nav role="navigation" class="nav-menu w-nav-menu">
           <a href="{home_link}" class="nav__link w-nav-link {home_act}">Home</a>
-          <a href="{depth_prefix}about.html" class="nav__link w-nav-link {about_act}">About Us</a>
+          <a href="/about" class="nav__link w-nav-link {about_act}">About Us</a>
           
           <!-- SERVICES DROPDOWN -->
           <div data-delay="0" data-hover="true" class="w-dropdown">
@@ -83,21 +81,21 @@ def get_global_nav(depth_prefix, active_item):
               {SVG_CHEVRON}
             </div>
             <nav class="w-dropdown-list">
-              <a href="{depth_prefix}dorn-spinal-therapy.html" class="w-dropdown-link">{SVG_SPINE} Dorn Spinal Alignment</a>
-              <a href="{depth_prefix}laser-therapy.html" class="w-dropdown-link">{SVG_LASER} Advanced Laser Therapy</a>
-              <a href="{depth_prefix}shockwave-therapy.html" class="w-dropdown-link">{SVG_WAVE} Radial Shockwave (ESWT)</a>
-              <a href="{depth_prefix}dry-needling.html" class="w-dropdown-link">{SVG_NEEDLE} Dry Needling (CDNT USA)</a>
-              <a href="{depth_prefix}tecar-therapy.html" class="w-dropdown-link">{SVG_ZAP} TECAR Radiofrequency</a>
-              <a href="{depth_prefix}cupping-iastm.html" class="w-dropdown-link">{SVG_LAYERS} Cupping &amp; IASTM</a>
-              <a href="{depth_prefix}electrotherapy.html" class="w-dropdown-link">{SVG_ACTIVITY} Electrotherapy &amp; Ultrasound</a>
-              <a href="{depth_prefix}sports-rehabilitation.html" class="w-dropdown-link">{SVG_AWARD} Sports Injury Rehab</a>
-              <a href="{depth_prefix}firefly-speech-language-therapy.html" class="w-dropdown-link">{SVG_SPEECH} Firefly Speech &amp; Language Therapy</a>
+              <a href="/dorn-spinal-therapy" class="w-dropdown-link">{SVG_SPINE} Dorn Spinal Alignment</a>
+              <a href="/laser-therapy" class="w-dropdown-link">{SVG_LASER} Advanced Laser Therapy</a>
+              <a href="/shockwave-therapy" class="w-dropdown-link">{SVG_WAVE} Radial Shockwave (ESWT)</a>
+              <a href="/dry-needling" class="w-dropdown-link">{SVG_NEEDLE} Dry Needling (CDNT USA)</a>
+              <a href="/tecar-therapy" class="w-dropdown-link">{SVG_ZAP} TECAR Radiofrequency</a>
+              <a href="/cupping-iastm" class="w-dropdown-link">{SVG_LAYERS} Cupping &amp; IASTM</a>
+              <a href="/electrotherapy" class="w-dropdown-link">{SVG_ACTIVITY} Electrotherapy &amp; Ultrasound</a>
+              <a href="/sports-rehabilitation" class="w-dropdown-link">{SVG_AWARD} Sports Injury Rehab</a>
+              <a href="/firefly-speech-language-therapy" class="w-dropdown-link">{SVG_SPEECH} Firefly Speech &amp; Language Therapy</a>
             </nav>
           </div>
 
-          <a href="{depth_prefix}faq.html" class="nav__link w-nav-link {faq_act}">FAQ</a>
-          <a href="{depth_prefix}free-assessment.html" class="nav__link w-nav-link {checker_act}">Pain Checker</a>
-          <a href="{depth_prefix}contact.html" class="nav__link w-nav-link {contact_act}">Contact</a>
+          <a href="/faq" class="nav__link w-nav-link {faq_act}">FAQ</a>
+          <a href="/free-assessment" class="nav__link w-nav-link {checker_act}">Pain Checker</a>
+          <a href="/contact" class="nav__link w-nav-link {contact_act}">Contact</a>
           <a href="tel:9042612895" class="button w-button nav-btn" style="background:#233E85; color:#FFFFFF; padding:9px 18px; font-size:13.5px; display:inline-flex; align-items:center; gap:8px;">
             {SVG_PHONE} <span>90426 12895</span>
           </a>
@@ -117,9 +115,7 @@ def get_global_nav(depth_prefix, active_item):
 
 
 def get_global_footer(depth_prefix):
-    home_link = depth_prefix if depth_prefix else "./"
-    if not home_link.endswith(('/', 'index.html')):
-        home_link = home_link + "index.html" if home_link else "./index.html"
+    home_link = "/"
 
     return f"""  <!-- STREAMLINED CLINICAL FOOTER (OPTIMIZED, BALANCED & FLAT) -->
   <footer class="footer" style="padding:56px 0 24px 0; background:#FFFFFF; border-top:1px solid #DCE5F5;">
@@ -150,13 +146,13 @@ def get_global_footer(depth_prefix):
           <div style="font-size:12px; font-weight:700; color:#ED1D7F; text-transform:uppercase; letter-spacing:1px; margin-bottom:14px;">Quick Navigation</div>
           <ul style="list-style:none; padding:0; margin:0; line-height:2.0; font-size:14px;">
             <li><a href="{home_link}" class="footer-link">Home</a></li>
-            <li><a href="{depth_prefix}about.html" class="footer-link">About Doctors &amp; Team</a></li>
-            <li><a href="{depth_prefix}dorn-spinal-therapy.html" class="footer-link">Dorn Spinal Alignment</a></li>
-            <li><a href="{depth_prefix}laser-therapy.html" class="footer-link">Advanced Laser Therapy</a></li>
-            <li><a href="{depth_prefix}sports-rehabilitation.html" class="footer-link">Sports Injury Rehab</a></li>
-            <li><a href="{depth_prefix}firefly-speech-language-therapy.html" class="footer-link">Firefly Speech &amp; Language Therapy</a></li>
-            <li><a href="{depth_prefix}faq.html" class="footer-link">Patient FAQs</a></li>
-            <li><a href="{depth_prefix}free-assessment.html" class="footer-link">Free Pain Checker</a></li>
+            <li><a href="/about" class="footer-link">About Doctors &amp; Team</a></li>
+            <li><a href="/dorn-spinal-therapy" class="footer-link">Dorn Spinal Alignment</a></li>
+            <li><a href="/laser-therapy" class="footer-link">Advanced Laser Therapy</a></li>
+            <li><a href="/sports-rehabilitation" class="footer-link">Sports Injury Rehab</a></li>
+            <li><a href="/firefly-speech-language-therapy" class="footer-link">Firefly Speech &amp; Language Therapy</a></li>
+            <li><a href="/faq" class="footer-link">Patient FAQs</a></li>
+            <li><a href="/free-assessment" class="footer-link">Free Pain Checker</a></li>
           </ul>
         </div>
 
@@ -173,7 +169,7 @@ def get_global_footer(depth_prefix):
             <strong>Timings:</strong> Mon&ndash;Fri: 9:30 AM &ndash; 8:00 PM<br>
             Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday
           </p>
-          <a href="{depth_prefix}contact.html" style="font-size:13px; font-weight:700; color:#233E85; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
+          <a href="/contact" style="font-size:13px; font-weight:700; color:#233E85; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
             View Map &amp; Directions &rarr;
           </a>
         </div>
