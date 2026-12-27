@@ -309,7 +309,7 @@ SERVICES_DATA = [
         "trust_points": [
             "Led by Ms. Arya. G",
             "Pediatric &amp; Adult Therapy",
-            "Individualized SLP Plans"
+            "Appointment-Based Consultation"
         ],
         "wa_text": "Hello%2C%20I%20would%20like%20to%20enquire%20about%20Firefly%20Speech%20%26%20Language%20Therapy",
         "why_title": "Structured Assessment &amp; Individualized Communication Care",
@@ -331,7 +331,7 @@ SERVICES_DATA = [
         "faqs": [
             ("Who can benefit from Firefly Speech &amp; Language Therapy?", "Both children and adults can benefit &mdash; including toddlers with delayed speech, school-age children with clarity or fluency difficulties, and adults recovering speech, language, voice, or swallowing function after stroke or illness."),
             ("What happens during the first consultation?", "The first visit focuses on understanding the patient's communication history, observing current speech and language skills, discussing goals with the family or patient, and outlining a tailored therapy plan."),
-            ("How do I book a Firefly Speech &amp; Language Therapy session?", "Call +91 90426 12895 or message us on WhatsApp to enquire about available assessment slots at our Nagappa Nagar, Chrompet clinic.")
+            ("How do I book a Firefly Speech &amp; Language Therapy session?", "Sessions are available strictly by appointment. Call +91 90426 12895 or message us on WhatsApp to schedule a consultation at our Nagappa Nagar, Chrompet clinic.")
         ],
         "supervision": {
             "kicker": "SPECIALIST LEADERSHIP",
@@ -342,9 +342,9 @@ SERVICES_DATA = [
                 "Pediatric &amp; Adult SLP",
                 "Voice, Fluency &amp; Neuro Rehab"
             ],
-            "card_title": "Enquire About a Session",
-            "card_body": "Reach our Chrompet clinic directly to check availability and schedule an initial speech and language consultation.",
-            "card_meta": "Mon&ndash;Fri: 9:30 AM &ndash; 8:00 PM &bull; Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday"
+            "card_title": "Appointment-Based Consultation",
+            "card_body": "Reach our Chrompet clinic directly to book a prior appointment for an initial speech and language consultation.",
+            "card_meta": "By Prior Appointment Only"
         }
     }
 ]
