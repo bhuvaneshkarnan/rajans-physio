@@ -5,7 +5,7 @@ from build_full_website import (
     SVG_CHECK, SVG_PHONE, SVG_WHATSAPP, SVG_STAR, SVG_MAP_PIN, SVG_MAIL,
     SVG_SHIELD, SVG_SPINE, SVG_ACTIVITY, SVG_LASER, SVG_CROSSHAIR, SVG_HOME,
     SVG_HEART, SVG_CALENDAR, SVG_CHEVRON, SVG_ARROW_RIGHT, SVG_AWARD, SVG_CLOCK,
-    SVG_WAVE, SVG_ZAP, SVG_NEEDLE, SVG_LAYERS
+    SVG_WAVE, SVG_ZAP, SVG_NEEDLE, SVG_LAYERS, SVG_SPEECH
 )
 from build_all_service_pages import SERVICES_DATA, render_service_page, render_contact_page
 
@@ -21,6 +21,12 @@ DOCTORS_TEAM = [
         "role": "Founder, Head Sports Physio &amp; Integrated Manual Therapist",
         "creds": "BPT, MPT (Sports), MD (AM), Dr.Acu, Dip MCP, Dip Varma, CDNT, CSMT, CEOMT, CKT, CCP, MIAP L-27944",
         "img": "dr_prabhu_rajan_profile.jpg",
+    },
+    {
+        "name": "Ms. Arya. G",
+        "role": "Associate Professor, Faculty of Audiology and Speech Language Pathology",
+        "creds": "Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai",
+        "img": "ms_arya_g.jpg",
     },
     {
         "name": "Dr. Bhavani.G, PT",
@@ -402,6 +408,31 @@ def render_homepage():
             </div>
           </a>
         </div>
+
+        <!-- FEATURED SPECIALTY SERVICE: FIREFLY SPEECH & LANGUAGE THERAPY -->
+        <a href="firefly-speech-language-therapy.html" style="text-decoration:none; color:inherit; display:block; margin-top:24px;">
+          <div class="bento-card reveal-blur" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; border:1px solid #DCE5F5;">
+            <div style="flex:1 1 320px;">
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
+                <div style="width:42px; height:42px; border-radius:10px; background:#FDF2F7; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                  {SVG_SPEECH}
+                </div>
+                <div>
+                  <div style="font-size:11px; font-weight:700; color:#ED1D7F; letter-spacing:1.2px; text-transform:uppercase;">Specialized Allied Service</div>
+                  <h3 style="font-family:'Recoleta',Georgia,serif; font-size:21px; line-height:1.25 !important; color:#233E85 !important; margin:2px 0 0 0;">
+                    Firefly Speech &amp; Language Therapy
+                  </h3>
+                </div>
+              </div>
+              <p style="font-size:14px; line-height:1.6 !important; color:#4A5568 !important; margin:0;">
+                Evidence-informed speech, language, fluency, voice, and communication therapy for children and adults, led by Ms. Arya. G.
+              </p>
+            </div>
+            <div style="font-size:13px; font-weight:700; color:#233E85; display:inline-flex; align-items:center; gap:6px; white-space:nowrap;">
+              <span>Explore Speech &amp; Language Therapy</span> {SVG_ARROW_RIGHT}
+            </div>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -1021,7 +1052,7 @@ def build_everything():
     # 2. Core Pages
     build_core_pages()
 
-    # 3. 8 Specialized Clinical & Contact Pages
+    # 3. 9 Specialized Clinical & Contact Pages
     print("Generating specialized service & contact pages...")
     for s in SERVICES_DATA:
         slug = s["slug"]

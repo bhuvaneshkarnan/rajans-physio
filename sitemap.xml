@@ -2,79 +2,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rajans-physio.vercel.app/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/contact.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/cupping-iastm.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/dorn-spinal-therapy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/dry-needling.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/electrotherapy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/faq.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://rajans-physio.vercel.app/firefly-speech-language-therapy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rajans-physio.vercel.app/free-assessment.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/laser-therapy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/shockwave-therapy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/sports-rehabilitation.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajans-physio.vercel.app/tecar-therapy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

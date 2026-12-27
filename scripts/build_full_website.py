@@ -26,6 +26,7 @@ SVG_WAVE = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="
 SVG_ZAP = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>'
 SVG_NEEDLE = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><line x1="2" y1="22" x2="16" y2="8"></line><path d="M14 6l4 4-2 2-4-4 2-2z"></path><path d="M18 2l4 4-2 2-4-4 2-2z"></path></svg>'
 SVG_LAYERS = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>'
+SVG_SPEECH = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#233E85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><line x1="8" y1="9" x2="16" y2="9"></line><line x1="8" y1="13" x2="13" y2="13"></line></svg>'
 
 
 def get_global_head(title, desc, asset_prefix):
@@ -90,6 +91,7 @@ def get_global_nav(depth_prefix, active_item):
               <a href="{depth_prefix}cupping-iastm.html" class="w-dropdown-link">{SVG_LAYERS} Cupping &amp; IASTM</a>
               <a href="{depth_prefix}electrotherapy.html" class="w-dropdown-link">{SVG_ACTIVITY} Electrotherapy &amp; Ultrasound</a>
               <a href="{depth_prefix}sports-rehabilitation.html" class="w-dropdown-link">{SVG_AWARD} Sports Injury Rehab</a>
+              <a href="{depth_prefix}firefly-speech-language-therapy.html" class="w-dropdown-link">{SVG_SPEECH} Firefly Speech &amp; Language Therapy</a>
             </nav>
           </div>
 
@@ -152,6 +154,7 @@ def get_global_footer(depth_prefix):
             <li><a href="{depth_prefix}dorn-spinal-therapy.html" class="footer-link">Dorn Spinal Alignment</a></li>
             <li><a href="{depth_prefix}laser-therapy.html" class="footer-link">Advanced Laser Therapy</a></li>
             <li><a href="{depth_prefix}sports-rehabilitation.html" class="footer-link">Sports Injury Rehab</a></li>
+            <li><a href="{depth_prefix}firefly-speech-language-therapy.html" class="footer-link">Firefly Speech &amp; Language Therapy</a></li>
             <li><a href="{depth_prefix}faq.html" class="footer-link">Patient FAQs</a></li>
             <li><a href="{depth_prefix}free-assessment.html" class="footer-link">Free Pain Checker</a></li>
           </ul>

@@ -46,6 +46,7 @@ def run():
     os.makedirs(DEST_DIR, exist_ok=True)
     doctor_map = [
         ('Dr Prabhu Rajan,PT.jpeg', 'dr_prabhu_rajan_profile.jpg', None, 0.5),
+        ('Ms. Arya. G.jpg', 'ms_arya_g.jpg', None, 0.5),
         ('Dr. BHAVANI.G ,PT.jpeg', 'dr_bhavani_g.jpg', None, 0.5),
         ('Dr. Rasica. R, PT.jpeg', 'dr_rasica_r.jpg', None, 0.5),
         ('SP. Vijaykumar.jpg', 'sp_vijaykumar.jpg', 1214 / 1295, 0.52),

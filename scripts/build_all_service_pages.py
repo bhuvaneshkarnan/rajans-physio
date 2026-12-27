@@ -4,7 +4,7 @@ from build_full_website import (
     SVG_CHECK, SVG_PHONE, SVG_WHATSAPP, SVG_STAR, SVG_MAP_PIN, SVG_MAIL,
     SVG_SHIELD, SVG_SPINE, SVG_ACTIVITY, SVG_LASER, SVG_CROSSHAIR, SVG_HOME,
     SVG_HEART, SVG_CALENDAR, SVG_CHEVRON, SVG_ARROW_RIGHT, SVG_AWARD, SVG_CLOCK,
-    SVG_WAVE, SVG_ZAP, SVG_NEEDLE, SVG_LAYERS
+    SVG_WAVE, SVG_ZAP, SVG_NEEDLE, SVG_LAYERS, SVG_SPEECH
 )
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -290,6 +290,62 @@ SERVICES_DATA = [
             ("Do you treat recreational weekend athletes or only professionals?", "We treat athletes of all levels! Whether you play competitive cricket, run marathons, play weekend badminton, or work out at the gym, our sports rehabilitation protocols are tailored to your specific athletic goals."),
             ("How do you determine when it is safe to return to competitive sports?", "We do not guess. We conduct objective functional testing, including limb symmetry index (LSI), single-leg hop tests, Y-balance tests, and sport-specific agility drills before granting full clearance.")
         ]
+    },
+    {
+        "slug": "firefly-speech-language-therapy",
+        "breadcrumb": "Firefly Speech &amp; Language Therapy",
+        "title": "Firefly Speech & Language Therapy | Chrompet Chennai | Ms. Arya. G",
+        "desc": "Firefly Speech & Language Therapy led by Ms. Arya. G, Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+        "kicker": "FIREFLY SPEECH &amp; LANGUAGE THERAPY &bull; COMMUNICATION CARE",
+        "badge": "Firefly Speech &amp; Language Therapy",
+        "icon": SVG_SPEECH,
+        "h1": "Speech, language &amp; communication therapy for children and adults.",
+        "lead": "Firefly Speech &amp; Language Therapy provides structured, individualized speech-language assessment and therapy led by Ms. Arya. G &mdash; supporting speech clarity, language development, fluency, voice care, and neuro-communication recovery.",
+        "img": "ms_arya_g.jpg",
+        "img_pos": "center 15%",
+        "img_height": "440px",
+        "caption_label": "Specialist Lead",
+        "img_caption": "Ms. Arya. G &mdash; Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+        "trust_points": [
+            "Led by Ms. Arya. G",
+            "Pediatric &amp; Adult Therapy",
+            "Individualized SLP Plans"
+        ],
+        "wa_text": "Hello%2C%20I%20would%20like%20to%20enquire%20about%20Firefly%20Speech%20%26%20Language%20Therapy",
+        "why_title": "Structured Assessment &amp; Individualized Communication Care",
+        "why_text": "Every speech, language, and swallowing need is unique. Through careful clinical assessment, goal-directed therapy sessions, and practical caregiver guidance, Firefly Speech &amp; Language Therapy supports steady, meaningful progress in everyday communication.",
+        "steps": [
+            ("Comprehensive Evaluation", "Detailed assessment of speech sounds, receptive and expressive language, fluency, voice quality, or swallowing function."),
+            ("Individualized Therapy Plan", "Clear, milestone-based goals tailored to the child or adult, family priorities, and daily communication needs."),
+            ("Guided Therapy Sessions", "Structured one-on-one sessions using evidence-informed speech-language pathology techniques to build skills steadily."),
+            ("Caregiver &amp; Home Coaching", "Practical strategies and home practice routines so families and patients reinforce progress between sessions.")
+        ],
+        "conditions": [
+            ("Speech &amp; Language Delay", "Early intervention to build vocabulary, sentence formation, comprehension, and expressive communication in children.", SVG_SPEECH),
+            ("Articulation &amp; Clarity Disorders", "Targeted speech-sound training to help children and adults pronounce sounds clearly and speak with confidence.", SVG_ACTIVITY),
+            ("Fluency &amp; Stuttering Therapy", "Supportive fluency-shaping and stuttering modification techniques to reduce speech blocks and speaking anxiety.", SVG_WAVE),
+            ("Social Communication &amp; Autism Support", "Functional communication, turn-taking, and pragmatic language therapy designed to strengthen everyday interaction.", SVG_HEART),
+            ("Adult Aphasia &amp; Neuro-Communication", "Rehabilitation following stroke or neurological conditions to rebuild word-finding, comprehension, and motor speech.", SVG_SHIELD),
+            ("Voice &amp; Swallowing Care", "Assessment and therapy for vocal strain, hoarseness, resonance concerns, and safe swallowing function.", SVG_CHECK)
+        ],
+        "faqs": [
+            ("Who can benefit from Firefly Speech &amp; Language Therapy?", "Both children and adults can benefit &mdash; including toddlers with delayed speech, school-age children with clarity or fluency difficulties, and adults recovering speech, language, voice, or swallowing function after stroke or illness."),
+            ("What happens during the first consultation?", "The first visit focuses on understanding the patient's communication history, observing current speech and language skills, discussing goals with the family or patient, and outlining a tailored therapy plan."),
+            ("How do I book a Firefly Speech &amp; Language Therapy session?", "Call +91 90426 12895 or message us on WhatsApp to enquire about available assessment slots at our Nagappa Nagar, Chrompet clinic.")
+        ],
+        "supervision": {
+            "kicker": "SPECIALIST LEADERSHIP",
+            "heading": "Led by Ms. Arya. G",
+            "body": "Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+            "tags": [
+                "Firefly Speech &amp; Language Therapy",
+                "Pediatric &amp; Adult SLP",
+                "Voice, Fluency &amp; Neuro Rehab"
+            ],
+            "card_title": "Enquire About a Session",
+            "card_body": "Reach our Chrompet clinic directly to check availability and schedule an initial speech and language consultation.",
+            "card_meta": "Mon&ndash;Fri: 9:30 AM &ndash; 8:00 PM &bull; Sat: 9:00 AM &ndash; 5:00 PM &bull; Sun: Holiday"
+        }
     }
 ]
 
@@ -353,6 +409,95 @@ def render_service_page(service, depth_prefix):
             </div>
           </div>\n"""
 
+    # Optional per-service customizations
+    breadcrumb_label = service.get("breadcrumb", service["slug"].replace('-', ' ').title())
+    trust_points = service.get("trust_points", [
+        "100% Non-Surgical",
+        "Led by Dr. Prabhu Rajan, PT",
+        "Rapid Lasting Relief"
+    ])
+    trust_html = "\n".join(
+        f'              <div style="display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#233E85;">\n                {SVG_CHECK} {pt}\n              </div>'
+        for pt in trust_points
+    )
+    wa_text = service.get("wa_text", f"Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20consult%20regarding%20{service['slug']}")
+    caption_label = service.get("caption_label", "Chromepet Practice")
+    sup = service.get("supervision")
+    if sup:
+        sup_tags_html = "\n".join(f"              <span>&bull; {t}</span>" for t in sup["tags"])
+        supervision_html = f"""    <!-- SPECIALIST LEADERSHIP CALLOUT -->
+    <section class="section" style="background:#FFFFFF; padding:64px 0;">
+      <div class="container w-container">
+        <div style="background:#EEF3FA; border-radius:22px; padding:38px 44px; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:32px; align-items:center;">
+          <div>
+            <span style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#233E85;">{sup["kicker"]}</span>
+            <h3 style="font-family:'Recoleta',Georgia,serif; font-size:26px; line-height:1.24 !important; color:#233E85 !important; margin:10px 0 14px 0;">
+              {sup["heading"]}
+            </h3>
+            <p style="font-size:14.5px; line-height:1.6 !important; color:#334E54 !important; margin-bottom:18px;">
+              {sup["body"]}
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; font-size:13.5px; font-weight:600; color:#233E85;">
+{sup_tags_html}
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div style="display:inline-block; background:#FFFFFF; border-radius:18px; padding:24px 28px; text-align:left; border:1px solid #DCE5F5;">
+              <div style="font-family:'Recoleta',Georgia,serif; font-size:19px; font-weight:700; color:#233E85; margin-bottom:8px;">
+                {sup["card_title"]}
+              </div>
+              <p style="font-size:13.5px; line-height:1.55; color:#4A5568; margin-bottom:12px;">
+                {sup["card_body"]}
+              </p>
+              <p style="font-size:12.5px; font-weight:600; color:#536B88; margin:0 0 14px 0;">
+                {sup["card_meta"]}
+              </p>
+              <a href="tel:9042612895" style="font-size:13.5px; font-weight:700; color:#233E85; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
+                {SVG_PHONE} Call +91 90426 12895
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>"""
+    else:
+        supervision_html = f"""    <!-- DOCTOR & CLINIC CREDENTIALS CALLOUT -->
+    <section class="section" style="background:#FFFFFF; padding:64px 0;">
+      <div class="container w-container">
+        <div style="background:#EEF3FA; border-radius:22px; padding:38px 44px; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:32px; align-items:center;">
+          <div>
+            <span style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#233E85;">DOCTOR SUPERVISION</span>
+            <h3 style="font-family:'Recoleta',Georgia,serif; font-size:26px; line-height:1.24 !important; color:#233E85 !important; margin:10px 0 14px 0;">
+              Supervised directly by Dr. Prabhu Rajan, PT
+            </h3>
+            <p style="font-size:14.5px; line-height:1.6 !important; color:#334E54 !important; margin-bottom:18px;">
+              With 17 years of specialized practice, Dr. Prabhu Rajan personally conducts every initial biomechanical evaluation, formulates your therapy plan, and monitors your progress every session.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:14px; font-size:13.5px; font-weight:600; color:#233E85;">
+              <span>&bull; MIAP L-27944</span>
+              <span>&bull; MPT (Sports)</span>
+              <span>&bull; MD (AM) &amp; Dr.Acu</span>
+              <span>&bull; CDNT, CSMT, CEOMT</span>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div style="display:inline-block; background:#FFFFFF; border-radius:18px; padding:24px 28px; text-align:left; ">
+              <div style="display:flex; align-items:center; gap:6px; margin-bottom:8px;">
+                {SVG_STAR}{SVG_STAR}{SVG_STAR}{SVG_STAR}{SVG_STAR}
+                <span style="font-weight:700; font-size:14px; color:#233E85; margin-left:4px;">5.0 / 5.0</span>
+              </div>
+              <p style="font-size:13.5px; line-height:1.55; color:#4A5568; margin-bottom:12px; font-style:italic;">
+                "Dr. Prabhu's treatment for my back and spine gave me life-changing relief after months of suffering. Very gentle and thorough."
+              </p>
+              <p style="font-size:12.5px; font-weight:700; color:#233E85; margin:0;">
+                &mdash; Verified Patient Review (Practo &bull; 99% Recommended)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>"""
+
     html = f"""{get_global_head(service["title"], service["desc"], asset_prefix)}
 {get_global_nav(depth_prefix, "services")}
 
@@ -366,7 +511,7 @@ def render_service_page(service, depth_prefix):
           <span>/</span>
           <span style="color:#233E85;">Services</span>
           <span>/</span>
-          <span style="color:#233E85; font-weight:700;">{service["slug"].replace('-', ' ').title()}</span>
+          <span style="color:#233E85; font-weight:700;">{breadcrumb_label}</span>
         </div>
 
         <div class="hero-grid">
@@ -382,19 +527,11 @@ def render_service_page(service, depth_prefix):
             </p>
             
             <div style="display:flex; flex-wrap:wrap; gap:16px; margin-bottom:28px;">
-              <div style="display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#233E85;">
-                {SVG_CHECK} 100% Non-Surgical
-              </div>
-              <div style="display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#233E85;">
-                {SVG_CHECK} Led by Dr. Prabhu Rajan, PT
-              </div>
-              <div style="display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#233E85;">
-                {SVG_CHECK} Rapid Lasting Relief
-              </div>
+{trust_html}
             </div>
 
             <div style="display:flex; flex-wrap:wrap; gap:14px;">
-              <a href="https://wa.me/919042612895?text=Hello%20Dr.%20Prabhu%2C%20I%20would%20like%20to%20consult%20regarding%20{service['slug']}" target="_blank" class="btn-whatsapp">
+              <a href="https://wa.me/919042612895?text={wa_text}" target="_blank" class="btn-whatsapp">
                 {SVG_WHATSAPP} Book WhatsApp Consultation
               </a>
               <a href="tel:9042612895" class="btn-secondary">
@@ -408,7 +545,7 @@ def render_service_page(service, depth_prefix):
               <img src="{asset_prefix}images/{service['img']}" alt="{service['title']}" style="width:100%; height:{service.get('img_height', '360px')}; object-fit:cover; object-position:{service.get('img_pos', 'center center')}; display:block;" loading="eager"/>
               <div style="padding:18px 22px; background:#FFFFFF; border-top:1px solid #EEF2F4;">
                 <p style="font-size:13px; line-height:1.55; color:#536B88; margin:0;">
-                  <strong>Chromepet Practice:</strong> {service['img_caption']}
+                  <strong>{caption_label}:</strong> {service['img_caption']}
                 </p>
               </div>
             </div>
@@ -454,42 +591,7 @@ def render_service_page(service, depth_prefix):
       </div>
     </section>
 
-    <!-- DOCTOR & CLINIC CREDENTIALS CALLOUT -->
-    <section class="section" style="background:#FFFFFF; padding:64px 0;">
-      <div class="container w-container">
-        <div style="background:#EEF3FA; border-radius:22px; padding:38px 44px; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:32px; align-items:center;">
-          <div>
-            <span style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#233E85;">DOCTOR SUPERVISION</span>
-            <h3 style="font-family:'Recoleta',Georgia,serif; font-size:26px; line-height:1.24 !important; color:#233E85 !important; margin:10px 0 14px 0;">
-              Supervised directly by Dr. Prabhu Rajan, PT
-            </h3>
-            <p style="font-size:14.5px; line-height:1.6 !important; color:#334E54 !important; margin-bottom:18px;">
-              With 17 years of specialized practice, Dr. Prabhu Rajan personally conducts every initial biomechanical evaluation, formulates your therapy plan, and monitors your progress every session.
-            </p>
-            <div style="display:flex; flex-wrap:wrap; gap:14px; font-size:13.5px; font-weight:600; color:#233E85;">
-              <span>&bull; MIAP L-27944</span>
-              <span>&bull; MPT (Sports)</span>
-              <span>&bull; MD (AM) &amp; Dr.Acu</span>
-              <span>&bull; CDNT, CSMT, CEOMT</span>
-            </div>
-          </div>
-          <div style="text-align:right;">
-            <div style="display:inline-block; background:#FFFFFF; border-radius:18px; padding:24px 28px; text-align:left; ">
-              <div style="display:flex; align-items:center; gap:6px; margin-bottom:8px;">
-                {SVG_STAR}{SVG_STAR}{SVG_STAR}{SVG_STAR}{SVG_STAR}
-                <span style="font-weight:700; font-size:14px; color:#233E85; margin-left:4px;">5.0 / 5.0</span>
-              </div>
-              <p style="font-size:13.5px; line-height:1.55; color:#4A5568; margin-bottom:12px; font-style:italic;">
-                "Dr. Prabhu's treatment for my back and spine gave me life-changing relief after months of suffering. Very gentle and thorough."
-              </p>
-              <p style="font-size:12.5px; font-weight:700; color:#233E85; margin:0;">
-                &mdash; Verified Patient Review (Practo &bull; 99% Recommended)
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+{supervision_html}
 
     <!-- FAQ SECTION -->
     <section class="section" style="background:#FAF6EE; padding:64px 0;">
@@ -704,7 +806,7 @@ def render_contact_page(depth_prefix):
 
 # Generation execution
 def build_all():
-    print("Building all 8 service pages + contact page...")
+    print("Building all 9 service pages + contact page...")
     pages_to_build = []
 
     for s in SERVICES_DATA:
@@ -729,7 +831,7 @@ def build_all():
             f.write(content)
         print(f"Generated: {rel_path} ({len(content)} bytes)")
 
-    print(f"Successfully generated {len(pages_to_build)} files (10 pages x 2 dual routing formats)!")
+    print(f"Successfully generated {len(pages_to_build)} files ({len(SERVICES_DATA) + 1} pages x 2 dual routing formats)!")
 
 
 if __name__ == "__main__":

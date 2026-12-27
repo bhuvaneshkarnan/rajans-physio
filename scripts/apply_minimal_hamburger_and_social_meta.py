@@ -14,6 +14,7 @@ SERVICE_PAGES = {
     "cupping-iastm": "Cupping Therapy & IASTM Myofascial Release",
     "electrotherapy": "Electrotherapy & Therapeutic Ultrasound",
     "sports-rehabilitation": "Sports Injury Rehabilitation & Athletic Performance",
+    "firefly-speech-language-therapy": "Firefly Speech & Language Therapy",
     "about": "About Our Doctors & Clinical Team",
     "faq": "Frequently Asked Patient Questions",
     "contact": "Contact & Location - Chromepet, Chennai",
@@ -154,6 +155,10 @@ def generate_social_meta(rel_path):
         page_title = "Rajan's Physiotherapy & Pain Relief Centre | Chrompet, Chennai (Since 2009)"
         page_desc = "17+ Years of Clinical Excellence in Chrompet, Chennai. Over 1L+ patients healed without surgery. Specializing in Dorn spinal therapy, high-power laser & shockwave rehabilitation. Practo 99% Recommended."
         page_url = f"{SITE_URL}/"
+    elif base_name == "firefly-speech-language-therapy":
+        page_title = "Firefly Speech &amp; Language Therapy | Rajan's Physiotherapy &amp; Pain Relief Centre"
+        page_desc = "Firefly Speech &amp; Language Therapy led by Ms. Arya. G, Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai."
+        page_url = f"{SITE_URL}/firefly-speech-language-therapy.html"
     else:
         label = SERVICE_PAGES.get(base_name, base_name.replace("-", " ").title())
         page_title = f"{label} | Rajan's Physiotherapy & Pain Relief Centre"
