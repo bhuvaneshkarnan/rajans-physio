@@ -157,7 +157,7 @@ def generate_social_meta(rel_path):
         page_url = f"{SITE_URL}/"
     elif base_name == "firefly-speech-language-therapy":
         page_title = "Firefly Speech &amp; Language Therapy | Rajan's Physiotherapy &amp; Pain Relief Centre"
-        page_desc = "Firefly Speech &amp; Language Therapy led by Ms. Arya. G, Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai."
+        page_desc = "Firefly Speech &amp; Language Therapy led by Ms. Arya. G (BASLP, MSc. Speech Language Pathology, RCI CRR No. A42028), Associate Professor, Faculty of Audiology and Speech Language Pathology."
         page_url = f"{SITE_URL}/firefly-speech-language-therapy.html"
     else:
         label = SERVICE_PAGES.get(base_name, base_name.replace("-", " ").title())

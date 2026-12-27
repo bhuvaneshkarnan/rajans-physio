@@ -295,7 +295,7 @@ SERVICES_DATA = [
         "slug": "firefly-speech-language-therapy",
         "breadcrumb": "Firefly Speech &amp; Language Therapy",
         "title": "Firefly Speech & Language Therapy | Chrompet Chennai | Ms. Arya. G",
-        "desc": "Firefly Speech & Language Therapy led by Ms. Arya. G, Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+        "desc": "Firefly Speech & Language Therapy led by Ms. Arya. G (BASLP, MSc. Speech Language Pathology, RCI CRR No. A42028), Associate Professor, Faculty of Audiology and Speech Language Pathology.",
         "kicker": "FIREFLY SPEECH &amp; LANGUAGE THERAPY &bull; COMMUNICATION CARE",
         "badge": "Firefly Speech &amp; Language Therapy",
         "icon": SVG_SPEECH,
@@ -305,7 +305,7 @@ SERVICES_DATA = [
         "img_pos": "center 15%",
         "img_height": "440px",
         "caption_label": "Specialist Lead",
-        "img_caption": "Ms. Arya. G &mdash; Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+        "img_caption": "Ms. Arya. G &mdash; BASLP, MSc. Speech Language Pathology &bull; RCI CRR No. A42028.",
         "trust_points": [
             "Led by Ms. Arya. G",
             "Pediatric &amp; Adult Therapy",
@@ -336,7 +336,7 @@ SERVICES_DATA = [
         "supervision": {
             "kicker": "SPECIALIST LEADERSHIP",
             "heading": "Led by Ms. Arya. G",
-            "body": "Associate Professor, Faculty of Audiology and Speech Language Pathology, Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai.",
+            "body": "Associate Professor, Faculty of Audiology and Speech Language Pathology &bull; BASLP, MSc. Speech Language Pathology &bull; RCI CRR No. A42028.",
             "tags": [
                 "Firefly Speech &amp; Language Therapy",
                 "Pediatric &amp; Adult SLP",

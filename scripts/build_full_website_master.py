@@ -25,7 +25,7 @@ DOCTORS_TEAM = [
     {
         "name": "Ms. Arya. G",
         "role": "Associate Professor, Faculty of Audiology and Speech Language Pathology",
-        "creds": "Sree Balaji Medical College and Hospital, Bharath Institute of Higher Education and Research, Chennai",
+        "creds": "BASLP, MSc. Speech Language Pathology<br>RCI CRR No. A42028",
         "img": "ms_arya_g.jpg",
     },
     {
